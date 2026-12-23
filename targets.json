@@ -1,0 +1,4057 @@
+{
+"sounds/abilities/archer/archer_charged_shot_fire_01": {
+"clip": "ssg08_fire",
+"hero": "orion",
+"max": 2.2
+},
+"sounds/abilities/archer/archer_charged_shot_fire_02": {
+"clip": "ssg08_fire",
+"hero": "orion",
+"max": 2.2
+},
+"sounds/abilities/archer/archer_charged_shot_fire_03": {
+"clip": "ssg08_fire",
+"hero": "orion",
+"max": 2.2
+},
+"sounds/abilities/archer/archer_charged_shot_fire_04": {
+"clip": "ssg08_fire",
+"hero": "orion",
+"max": 2.2
+},
+"sounds/abilities/archer/archer_rain_of_arrows_wpn_fire_01": {
+"clip": "ssg08_fire",
+"hero": "orion",
+"max": 0.98
+},
+"sounds/abilities/archer/archer_rain_of_arrows_wpn_fire_02": {
+"clip": "ssg08_fire",
+"hero": "orion",
+"max": 0.98
+},
+"sounds/abilities/archer/archer_rain_of_arrows_wpn_fire_03": {
+"clip": "ssg08_fire",
+"hero": "orion",
+"max": 0.98
+},
+"sounds/abilities/archer/archer_rain_of_arrows_wpn_fire_04": {
+"clip": "ssg08_fire",
+"hero": "orion",
+"max": 0.98
+},
+"sounds/abilities/archer/archer_rain_of_arrows_wpn_fire_05": {
+"clip": "ssg08_fire",
+"hero": "orion",
+"max": 0.98
+},
+"sounds/abilities/archer/archer_rain_of_arrows_wpn_fire_06": {
+"clip": "ssg08_fire",
+"hero": "orion",
+"max": 0.98
+},
+"sounds/abilities/archer/archer_rain_of_arrows_wpn_fire_07": {
+"clip": "ssg08_fire",
+"hero": "orion",
+"max": 0.98
+},
+"sounds/abilities/archer/archer_rain_of_arrows_wpn_fire_08": {
+"clip": "ssg08_fire",
+"hero": "orion",
+"max": 0.98
+},
+"sounds/abilities/chrono/chrono_kinetic_carbine_fire_01": {
+"clip": "awp_fire",
+"hero": "chrono",
+"max": 4
+},
+"sounds/abilities/hornet/vindicta_assassinate_fire_01": {
+"clip": "awp_fire",
+"hero": "hornet",
+"max": 3.0
+},
+"sounds/abilities/hornet/vindicta_assassinate_fire_02": {
+"clip": "awp_fire",
+"hero": "hornet",
+"max": 3.0
+},
+"sounds/abilities/hornet/vindicta_assassinate_fire_03": {
+"clip": "awp_fire",
+"hero": "hornet",
+"max": 3.0
+},
+"sounds/abilities/hornet/vindicta_assassinate_fire_04": {
+"clip": "awp_fire",
+"hero": "hornet",
+"max": 3.0
+},
+"sounds/abilities/hornet/vindicta_assassinate_fire_05": {
+"clip": "awp_fire",
+"hero": "hornet",
+"max": 3.0
+},
+"sounds/abilities/hornet/vindicta_assassinate_scope_in": {
+"clip": "awp_zoom_in",
+"hero": "hornet",
+"max": 0.8
+},
+"sounds/abilities/hornet/vindicta_assassinate_scope_out": {
+"clip": "awp_zoom_out",
+"hero": "hornet",
+"max": 0.46
+},
+"sounds/abilities/priest/priest_a2_gutshot_cock_01": {
+"clip": "sawedoff_pump",
+"hero": "priest",
+"max": 0.39
+},
+"sounds/abilities/priest/priest_a2_gutshot_cock_02": {
+"clip": "sawedoff_pump",
+"hero": "priest",
+"max": 0.39
+},
+"sounds/abilities/priest/priest_a2_gutshot_cock_03": {
+"clip": "sawedoff_pump",
+"hero": "priest",
+"max": 0.39
+},
+"sounds/abilities/priest/priest_a2_gutshot_fire_01": {
+"clip": "sawedoff_fire",
+"hero": "priest",
+"max": 3.23
+},
+"sounds/abilities/priest/priest_a2_gutshot_fire_02": {
+"clip": "sawedoff_fire",
+"hero": "priest",
+"max": 3.23
+},
+"sounds/abilities/priest/priest_a2_gutshot_fire_03": {
+"clip": "sawedoff_fire",
+"hero": "priest",
+"max": 3.23
+},
+"sounds/abilities/priest/priest_crossbow_reload_end_01": {
+"clip": "awp_end",
+"hero": "priest",
+"max": 0.48
+},
+"sounds/abilities/priest/priest_crossbow_reload_end_02": {
+"clip": "awp_end",
+"hero": "priest",
+"max": 0.48
+},
+"sounds/abilities/priest/priest_crossbow_reload_end_03": {
+"clip": "awp_end",
+"hero": "priest",
+"max": 0.48
+},
+"sounds/abilities/priest/priest_crossbow_reload_mid_01": {
+"clip": "awp_mid",
+"hero": "priest",
+"max": 0.39
+},
+"sounds/abilities/priest/priest_crossbow_reload_mid_02": {
+"clip": "awp_mid",
+"hero": "priest",
+"max": 0.39
+},
+"sounds/abilities/priest/priest_crossbow_reload_mid_03": {
+"clip": "awp_mid",
+"hero": "priest",
+"max": 0.39
+},
+"sounds/abilities/priest/priest_crossbow_reload_start_01": {
+"clip": "awp_start",
+"hero": "priest",
+"max": 0.26
+},
+"sounds/abilities/priest/priest_crossbow_reload_start_02": {
+"clip": "awp_start",
+"hero": "priest",
+"max": 0.26
+},
+"sounds/abilities/priest/priest_crossbow_reload_start_03": {
+"clip": "awp_start",
+"hero": "priest",
+"max": 0.26
+},
+"sounds/abilities/priest/priest_witching_hour_last_shot_01": {
+"clip": "mute",
+"hero": "priest",
+"max": 0.05
+},
+"sounds/abilities/priest/priest_witching_hour_shoot_01": {
+"clip": "awp_fire",
+"hero": "priest",
+"max": 1.17
+},
+"sounds/abilities/priest/priest_witching_hour_shoot_02": {
+"clip": "awp_fire",
+"hero": "priest",
+"max": 1.17
+},
+"sounds/abilities/priest/priest_witching_hour_shoot_03": {
+"clip": "awp_fire",
+"hero": "priest",
+"max": 1.17
+},
+"sounds/abilities/priest/priest_witching_hour_shoot_04": {
+"clip": "awp_fire",
+"hero": "priest",
+"max": 1.17
+},
+"sounds/abilities/priest/priest_witching_hour_shoot_05": {
+"clip": "awp_fire",
+"hero": "priest",
+"max": 1.17
+},
+"sounds/weapons/abrams/abrams_weapon_fire_first_01": {
+"clip": "r8_fire",
+"hero": "abrams",
+"max": 1.18
+},
+"sounds/weapons/abrams/abrams_weapon_fire_first_02": {
+"clip": "r8_fire",
+"hero": "abrams",
+"max": 1.18
+},
+"sounds/weapons/abrams/abrams_weapon_fire_first_03": {
+"clip": "r8_fire",
+"hero": "abrams",
+"max": 1.18
+},
+"sounds/weapons/abrams/abrams_weapon_fire_first_04": {
+"clip": "r8_fire",
+"hero": "abrams",
+"max": 1.18
+},
+"sounds/weapons/abrams/abrams_weapon_fire_first_05": {
+"clip": "r8_fire",
+"hero": "abrams",
+"max": 1.18
+},
+"sounds/weapons/abrams/abrams_weapon_fire_first_06": {
+"clip": "r8_fire",
+"hero": "abrams",
+"max": 1.18
+},
+"sounds/weapons/abrams/abrams_weapon_fire_mid_01": {
+"clip": "r8_fire",
+"hero": "abrams",
+"max": 1.6
+},
+"sounds/weapons/abrams/abrams_weapon_fire_mid_02": {
+"clip": "r8_fire",
+"hero": "abrams",
+"max": 1.6
+},
+"sounds/weapons/abrams/abrams_weapon_fire_mid_03": {
+"clip": "r8_fire",
+"hero": "abrams",
+"max": 1.6
+},
+"sounds/weapons/abrams/abrams_weapon_fire_mid_04": {
+"clip": "r8_fire",
+"hero": "abrams",
+"max": 1.6
+},
+"sounds/weapons/abrams/abrams_weapon_fire_mid_05": {
+"clip": "r8_fire",
+"hero": "abrams",
+"max": 1.6
+},
+"sounds/weapons/abrams/abrams_weapon_fire_mid_06": {
+"clip": "r8_fire",
+"hero": "abrams",
+"max": 1.6
+},
+"sounds/weapons/abrams/abrams_weapon_fire_tail_01": {
+"clip": "mute",
+"hero": "abrams",
+"max": 0.05
+},
+"sounds/weapons/abrams/abrams_weapon_fire_tail_02": {
+"clip": "mute",
+"hero": "abrams",
+"max": 0.05
+},
+"sounds/weapons/abrams/abrams_weapon_fire_tail_03": {
+"clip": "mute",
+"hero": "abrams",
+"max": 0.05
+},
+"sounds/weapons/abrams/abrams_weapon_fire_tail_04": {
+"clip": "mute",
+"hero": "abrams",
+"max": 0.05
+},
+"sounds/weapons/abrams/abrams_weapon_fire_tail_05": {
+"clip": "mute",
+"hero": "abrams",
+"max": 0.05
+},
+"sounds/weapons/abrams/abrams_weapon_fire_tail_06": {
+"clip": "mute",
+"hero": "abrams",
+"max": 0.05
+},
+"sounds/weapons/abrams/reload/abram_wpn_reload_bullet_01": {
+"clip": "r8_round",
+"hero": "abrams",
+"max": 0.26
+},
+"sounds/weapons/abrams/reload/abram_wpn_reload_bullet_02": {
+"clip": "r8_round",
+"hero": "abrams",
+"max": 0.26
+},
+"sounds/weapons/abrams/reload/abram_wpn_reload_bullet_03": {
+"clip": "r8_round",
+"hero": "abrams",
+"max": 0.26
+},
+"sounds/weapons/abrams/reload/abram_wpn_reload_bullet_04": {
+"clip": "r8_round",
+"hero": "abrams",
+"max": 0.26
+},
+"sounds/weapons/abrams/reload/abram_wpn_reload_bullet_05": {
+"clip": "r8_round",
+"hero": "abrams",
+"max": 0.26
+},
+"sounds/weapons/abrams/reload/abram_wpn_reload_end_01": {
+"clip": "r8_end",
+"hero": "abrams",
+"max": 0.62
+},
+"sounds/weapons/abrams/reload/abram_wpn_reload_end_02": {
+"clip": "r8_end",
+"hero": "abrams",
+"max": 0.62
+},
+"sounds/weapons/abrams/reload/abram_wpn_reload_end_03": {
+"clip": "r8_end",
+"hero": "abrams",
+"max": 0.62
+},
+"sounds/weapons/abrams/reload/abram_wpn_reload_start_01": {
+"clip": "r8_start",
+"hero": "abrams",
+"max": 1.54
+},
+"sounds/weapons/abrams/reload/abram_wpn_reload_start_02": {
+"clip": "r8_start",
+"hero": "abrams",
+"max": 1.54
+},
+"sounds/weapons/abrams/reload/abram_wpn_reload_start_03": {
+"clip": "r8_start",
+"hero": "abrams",
+"max": 1.54
+},
+"sounds/weapons/abrams/reload/abrams_wpn_last_shot_01": {
+"clip": "mute",
+"hero": "abrams",
+"max": 0.05
+},
+"sounds/weapons/astro/astro_wpn_fire_main_01": {
+"clip": "r8_fire",
+"hero": "astro",
+"max": 1.6
+},
+"sounds/weapons/astro/astro_wpn_fire_main_02": {
+"clip": "r8_fire",
+"hero": "astro",
+"max": 1.6
+},
+"sounds/weapons/astro/astro_wpn_fire_main_03": {
+"clip": "r8_fire",
+"hero": "astro",
+"max": 1.6
+},
+"sounds/weapons/astro/astro_wpn_fire_main_04": {
+"clip": "r8_fire",
+"hero": "astro",
+"max": 1.6
+},
+"sounds/weapons/astro/astro_wpn_fire_main_05": {
+"clip": "r8_fire",
+"hero": "astro",
+"max": 1.6
+},
+"sounds/weapons/astro/astro_wpn_fire_main_06": {
+"clip": "r8_fire",
+"hero": "astro",
+"max": 1.6
+},
+"sounds/weapons/astro/astro_wpn_fire_tail_ext_01": {
+"clip": "mute",
+"hero": "astro",
+"max": 0.05
+},
+"sounds/weapons/astro/astro_wpn_fire_tail_ext_02": {
+"clip": "mute",
+"hero": "astro",
+"max": 0.05
+},
+"sounds/weapons/astro/astro_wpn_fire_tail_ext_03": {
+"clip": "mute",
+"hero": "astro",
+"max": 0.05
+},
+"sounds/weapons/astro/astro_wpn_fire_tail_ext_04": {
+"clip": "mute",
+"hero": "astro",
+"max": 0.05
+},
+"sounds/weapons/astro/astro_wpn_fire_tail_ext_05": {
+"clip": "mute",
+"hero": "astro",
+"max": 0.05
+},
+"sounds/weapons/astro/astro_wpn_fire_tail_ext_06": {
+"clip": "mute",
+"hero": "astro",
+"max": 0.05
+},
+"sounds/weapons/astro/holliday_wpn_last_shot_01": {
+"clip": "mute",
+"hero": "astro",
+"max": 0.05
+},
+"sounds/weapons/astro/reload/holliday_wpn_reload_end_01": {
+"clip": "r8_end",
+"hero": "astro",
+"max": 0.36
+},
+"sounds/weapons/astro/reload/holliday_wpn_reload_end_02": {
+"clip": "r8_end",
+"hero": "astro",
+"max": 0.36
+},
+"sounds/weapons/astro/reload/holliday_wpn_reload_end_03": {
+"clip": "r8_end",
+"hero": "astro",
+"max": 0.36
+},
+"sounds/weapons/astro/reload/holliday_wpn_reload_mid_01": {
+"clip": "r8_mid",
+"hero": "astro",
+"max": 0.49
+},
+"sounds/weapons/astro/reload/holliday_wpn_reload_mid_02": {
+"clip": "r8_mid",
+"hero": "astro",
+"max": 0.49
+},
+"sounds/weapons/astro/reload/holliday_wpn_reload_mid_03": {
+"clip": "r8_mid",
+"hero": "astro",
+"max": 0.49
+},
+"sounds/weapons/astro/reload/holliday_wpn_reload_start_01": {
+"clip": "r8_start",
+"hero": "astro",
+"max": 1.54
+},
+"sounds/weapons/astro/reload/holliday_wpn_reload_start_02": {
+"clip": "r8_start",
+"hero": "astro",
+"max": 1.54
+},
+"sounds/weapons/astro/reload/holliday_wpn_reload_start_03": {
+"clip": "r8_start",
+"hero": "astro",
+"max": 1.54
+},
+"sounds/weapons/chrono/chrono_weapon_fire_01": {
+"clip": "famas_fire",
+"hero": "chrono",
+"max": 0.8
+},
+"sounds/weapons/chrono/chrono_weapon_fire_02": {
+"clip": "famas_fire",
+"hero": "chrono",
+"max": 0.8
+},
+"sounds/weapons/chrono/chrono_weapon_fire_03": {
+"clip": "famas_fire",
+"hero": "chrono",
+"max": 0.8
+},
+"sounds/weapons/chrono/chrono_weapon_fire_04": {
+"clip": "famas_fire",
+"hero": "chrono",
+"max": 0.8
+},
+"sounds/weapons/chrono/chrono_weapon_fire_05": {
+"clip": "famas_fire",
+"hero": "chrono",
+"max": 0.8
+},
+"sounds/weapons/chrono/chrono_weapon_fire_06": {
+"clip": "famas_fire",
+"hero": "chrono",
+"max": 0.8
+},
+"sounds/weapons/chrono/paradox_wpn_last_shot_01": {
+"clip": "mute",
+"hero": "chrono",
+"max": 0.05
+},
+"sounds/weapons/chrono/reload/paradox_wpn_reload_end_01": {
+"clip": "famas_end",
+"hero": "chrono",
+"max": 0.7
+},
+"sounds/weapons/chrono/reload/paradox_wpn_reload_end_02": {
+"clip": "famas_end",
+"hero": "chrono",
+"max": 0.7
+},
+"sounds/weapons/chrono/reload/paradox_wpn_reload_end_03": {
+"clip": "famas_end",
+"hero": "chrono",
+"max": 0.7
+},
+"sounds/weapons/chrono/reload/paradox_wpn_reload_mid_01": {
+"clip": "famas_mid",
+"hero": "chrono",
+"max": 0.94
+},
+"sounds/weapons/chrono/reload/paradox_wpn_reload_mid_02": {
+"clip": "famas_mid",
+"hero": "chrono",
+"max": 0.94
+},
+"sounds/weapons/chrono/reload/paradox_wpn_reload_mid_03": {
+"clip": "famas_mid",
+"hero": "chrono",
+"max": 0.94
+},
+"sounds/weapons/chrono/reload/paradox_wpn_reload_start_01": {
+"clip": "famas_start",
+"hero": "chrono",
+"max": 1.02
+},
+"sounds/weapons/chrono/reload/paradox_wpn_reload_start_02": {
+"clip": "famas_start",
+"hero": "chrono",
+"max": 1.02
+},
+"sounds/weapons/chrono/reload/paradox_wpn_reload_start_03": {
+"clip": "famas_start",
+"hero": "chrono",
+"max": 1.02
+},
+"sounds/weapons/doorman/doorman_wpn_fire_01": {
+"clip": "r8_fire",
+"hero": "doorman",
+"max": 1.6
+},
+"sounds/weapons/doorman/doorman_wpn_fire_02": {
+"clip": "r8_fire",
+"hero": "doorman",
+"max": 1.6
+},
+"sounds/weapons/doorman/doorman_wpn_fire_03": {
+"clip": "r8_fire",
+"hero": "doorman",
+"max": 1.6
+},
+"sounds/weapons/doorman/doorman_wpn_fire_04": {
+"clip": "r8_fire",
+"hero": "doorman",
+"max": 1.6
+},
+"sounds/weapons/doorman/doorman_wpn_fire_05": {
+"clip": "r8_fire",
+"hero": "doorman",
+"max": 1.6
+},
+"sounds/weapons/doorman/doorman_wpn_fire_06": {
+"clip": "r8_fire",
+"hero": "doorman",
+"max": 1.6
+},
+"sounds/weapons/doorman/doorman_wpn_fire_07": {
+"clip": "r8_fire",
+"hero": "doorman",
+"max": 1.6
+},
+"sounds/weapons/doorman/doorman_wpn_fire_tail_01": {
+"clip": "mute",
+"hero": "doorman",
+"max": 0.05
+},
+"sounds/weapons/doorman/doorman_wpn_fire_tail_02": {
+"clip": "mute",
+"hero": "doorman",
+"max": 0.05
+},
+"sounds/weapons/doorman/doorman_wpn_fire_tail_03": {
+"clip": "mute",
+"hero": "doorman",
+"max": 0.05
+},
+"sounds/weapons/doorman/doorman_wpn_fire_tail_04": {
+"clip": "mute",
+"hero": "doorman",
+"max": 0.05
+},
+"sounds/weapons/doorman/doorman_wpn_fire_tail_05": {
+"clip": "mute",
+"hero": "doorman",
+"max": 0.05
+},
+"sounds/weapons/doorman/doorman_wpn_fire_tail_06": {
+"clip": "mute",
+"hero": "doorman",
+"max": 0.05
+},
+"sounds/weapons/doorman/reload/doorman_wpn_reload_end_01": {
+"clip": "r8_end",
+"hero": "doorman",
+"max": 0.43
+},
+"sounds/weapons/doorman/reload/doorman_wpn_reload_end_02": {
+"clip": "r8_end",
+"hero": "doorman",
+"max": 0.43
+},
+"sounds/weapons/doorman/reload/doorman_wpn_reload_end_03": {
+"clip": "r8_end",
+"hero": "doorman",
+"max": 0.43
+},
+"sounds/weapons/doorman/reload/doorman_wpn_reload_mid_01": {
+"clip": "r8_mid",
+"hero": "doorman",
+"max": 0.65
+},
+"sounds/weapons/doorman/reload/doorman_wpn_reload_mid_02": {
+"clip": "r8_mid",
+"hero": "doorman",
+"max": 0.65
+},
+"sounds/weapons/doorman/reload/doorman_wpn_reload_mid_03": {
+"clip": "r8_mid",
+"hero": "doorman",
+"max": 0.65
+},
+"sounds/weapons/doorman/reload/doorman_wpn_reload_start_01": {
+"clip": "r8_start",
+"hero": "doorman",
+"max": 1.51
+},
+"sounds/weapons/doorman/reload/doorman_wpn_reload_start_02": {
+"clip": "r8_start",
+"hero": "doorman",
+"max": 1.51
+},
+"sounds/weapons/doorman/reload/doorman_wpn_reload_start_03": {
+"clip": "r8_start",
+"hero": "doorman",
+"max": 1.51
+},
+"sounds/weapons/dynamo/dynamo_weapon_fire_first_01": {
+"clip": "glock_fire",
+"hero": "dynamo",
+"max": 0.8
+},
+"sounds/weapons/dynamo/dynamo_weapon_fire_first_02": {
+"clip": "glock_fire",
+"hero": "dynamo",
+"max": 0.8
+},
+"sounds/weapons/dynamo/dynamo_weapon_fire_first_03": {
+"clip": "glock_fire",
+"hero": "dynamo",
+"max": 0.8
+},
+"sounds/weapons/dynamo/dynamo_weapon_fire_first_04": {
+"clip": "glock_fire",
+"hero": "dynamo",
+"max": 0.8
+},
+"sounds/weapons/dynamo/dynamo_weapon_fire_first_05": {
+"clip": "glock_fire",
+"hero": "dynamo",
+"max": 0.8
+},
+"sounds/weapons/dynamo/dynamo_weapon_fire_first_06": {
+"clip": "glock_fire",
+"hero": "dynamo",
+"max": 0.8
+},
+"sounds/weapons/dynamo/dynamo_weapon_fire_first_07": {
+"clip": "glock_fire",
+"hero": "dynamo",
+"max": 0.8
+},
+"sounds/weapons/dynamo/dynamo_weapon_fire_first_08": {
+"clip": "glock_fire",
+"hero": "dynamo",
+"max": 0.8
+},
+"sounds/weapons/dynamo/dynamo_weapon_fire_first_09": {
+"clip": "glock_fire",
+"hero": "dynamo",
+"max": 0.8
+},
+"sounds/weapons/dynamo/dynamo_weapon_fire_first_10": {
+"clip": "glock_fire",
+"hero": "dynamo",
+"max": 0.8
+},
+"sounds/weapons/dynamo/dynamo_weapon_fire_main_01": {
+"clip": "glock_fire",
+"hero": "dynamo",
+"max": 0.8
+},
+"sounds/weapons/dynamo/dynamo_weapon_fire_main_02": {
+"clip": "glock_fire",
+"hero": "dynamo",
+"max": 0.8
+},
+"sounds/weapons/dynamo/dynamo_weapon_fire_main_03": {
+"clip": "glock_fire",
+"hero": "dynamo",
+"max": 0.8
+},
+"sounds/weapons/dynamo/dynamo_weapon_fire_main_04": {
+"clip": "glock_fire",
+"hero": "dynamo",
+"max": 0.8
+},
+"sounds/weapons/dynamo/dynamo_weapon_fire_main_05": {
+"clip": "glock_fire",
+"hero": "dynamo",
+"max": 0.8
+},
+"sounds/weapons/dynamo/dynamo_weapon_fire_main_06": {
+"clip": "glock_fire",
+"hero": "dynamo",
+"max": 0.8
+},
+"sounds/weapons/dynamo/dynamo_weapon_fire_main_07": {
+"clip": "glock_fire",
+"hero": "dynamo",
+"max": 0.8
+},
+"sounds/weapons/dynamo/dynamo_weapon_fire_main_08": {
+"clip": "glock_fire",
+"hero": "dynamo",
+"max": 0.8
+},
+"sounds/weapons/dynamo/dynamo_weapon_fire_main_09": {
+"clip": "glock_fire",
+"hero": "dynamo",
+"max": 0.8
+},
+"sounds/weapons/dynamo/dynamo_weapon_fire_main_10": {
+"clip": "glock_fire",
+"hero": "dynamo",
+"max": 0.8
+},
+"sounds/weapons/dynamo/dynamo_weapon_fire_tail_01": {
+"clip": "mute",
+"hero": "dynamo",
+"max": 0.05
+},
+"sounds/weapons/dynamo/dynamo_weapon_fire_tail_02": {
+"clip": "mute",
+"hero": "dynamo",
+"max": 0.05
+},
+"sounds/weapons/dynamo/dynamo_weapon_fire_tail_03": {
+"clip": "mute",
+"hero": "dynamo",
+"max": 0.05
+},
+"sounds/weapons/dynamo/dynamo_weapon_fire_tail_04": {
+"clip": "mute",
+"hero": "dynamo",
+"max": 0.05
+},
+"sounds/weapons/dynamo/dynamo_weapon_fire_tail_05": {
+"clip": "mute",
+"hero": "dynamo",
+"max": 0.05
+},
+"sounds/weapons/dynamo/dynamo_weapon_fire_tail_06": {
+"clip": "mute",
+"hero": "dynamo",
+"max": 0.05
+},
+"sounds/weapons/dynamo/dynamo_weapon_fire_tail_07": {
+"clip": "mute",
+"hero": "dynamo",
+"max": 0.05
+},
+"sounds/weapons/dynamo/dynamo_weapon_fire_tail_08": {
+"clip": "mute",
+"hero": "dynamo",
+"max": 0.05
+},
+"sounds/weapons/dynamo/dynamo_weapon_fire_tail_09": {
+"clip": "mute",
+"hero": "dynamo",
+"max": 0.05
+},
+"sounds/weapons/dynamo/dynamo_weapon_fire_tail_10": {
+"clip": "mute",
+"hero": "dynamo",
+"max": 0.05
+},
+"sounds/weapons/dynamo/dynamo_wpn_last_shot_01": {
+"clip": "mute",
+"hero": "dynamo",
+"max": 0.05
+},
+"sounds/weapons/dynamo/reload/dynamo_wpn_reload_end_01": {
+"clip": "glock_end",
+"hero": "dynamo",
+"max": 0.81
+},
+"sounds/weapons/dynamo/reload/dynamo_wpn_reload_end_02": {
+"clip": "glock_end",
+"hero": "dynamo",
+"max": 0.81
+},
+"sounds/weapons/dynamo/reload/dynamo_wpn_reload_end_03": {
+"clip": "glock_end",
+"hero": "dynamo",
+"max": 0.81
+},
+"sounds/weapons/dynamo/reload/dynamo_wpn_reload_mid_01": {
+"clip": "glock_mid",
+"hero": "dynamo",
+"max": 1.0
+},
+"sounds/weapons/dynamo/reload/dynamo_wpn_reload_mid_02": {
+"clip": "glock_mid",
+"hero": "dynamo",
+"max": 1.0
+},
+"sounds/weapons/dynamo/reload/dynamo_wpn_reload_mid_03": {
+"clip": "glock_mid",
+"hero": "dynamo",
+"max": 1.0
+},
+"sounds/weapons/dynamo/reload/dynamo_wpn_reload_start_01": {
+"clip": "glock_start",
+"hero": "dynamo",
+"max": 2.21
+},
+"sounds/weapons/dynamo/reload/dynamo_wpn_reload_start_02": {
+"clip": "glock_start",
+"hero": "dynamo",
+"max": 2.21
+},
+"sounds/weapons/dynamo/reload/dynamo_wpn_reload_start_03": {
+"clip": "glock_start",
+"hero": "dynamo",
+"max": 2.21
+},
+"sounds/weapons/fencer/fencer_last_shot_01": {
+"clip": "mute",
+"hero": "fencer",
+"max": 0.05
+},
+"sounds/weapons/fencer/fencer_weapon_tail_01": {
+"clip": "mute",
+"hero": "fencer",
+"max": 0.05
+},
+"sounds/weapons/fencer/fencer_weapon_tail_02": {
+"clip": "mute",
+"hero": "fencer",
+"max": 0.05
+},
+"sounds/weapons/fencer/fencer_weapon_tail_03": {
+"clip": "mute",
+"hero": "fencer",
+"max": 0.05
+},
+"sounds/weapons/fencer/fencer_weapon_tail_04": {
+"clip": "mute",
+"hero": "fencer",
+"max": 0.05
+},
+"sounds/weapons/fencer/fencer_weapon_tail_05": {
+"clip": "mute",
+"hero": "fencer",
+"max": 0.05
+},
+"sounds/weapons/fencer/fencer_weapon_tail_06": {
+"clip": "mute",
+"hero": "fencer",
+"max": 0.05
+},
+"sounds/weapons/fencer/fencer_weapon_tail_07": {
+"clip": "mute",
+"hero": "fencer",
+"max": 0.05
+},
+"sounds/weapons/fencer/fencer_wpn_fire_01": {
+"clip": "karambit_fire",
+"hero": "fencer",
+"max": 1.6
+},
+"sounds/weapons/fencer/fencer_wpn_fire_02": {
+"clip": "karambit_fire",
+"hero": "fencer",
+"max": 1.6
+},
+"sounds/weapons/fencer/fencer_wpn_fire_03": {
+"clip": "karambit_fire",
+"hero": "fencer",
+"max": 1.6
+},
+"sounds/weapons/fencer/fencer_wpn_fire_04": {
+"clip": "karambit_fire",
+"hero": "fencer",
+"max": 1.6
+},
+"sounds/weapons/fencer/fencer_wpn_fire_05": {
+"clip": "karambit_fire",
+"hero": "fencer",
+"max": 1.6
+},
+"sounds/weapons/fencer/reload/fencer_reload_end_01": {
+"clip": "karambit_end",
+"hero": "fencer",
+"max": 1.8
+},
+"sounds/weapons/fencer/reload/fencer_reload_end_02": {
+"clip": "karambit_end",
+"hero": "fencer",
+"max": 1.8
+},
+"sounds/weapons/fencer/reload/fencer_reload_end_03": {
+"clip": "karambit_end",
+"hero": "fencer",
+"max": 1.8
+},
+"sounds/weapons/fencer/reload/fencer_reload_mid_01": {
+"clip": "karambit_mid",
+"hero": "fencer",
+"max": 2.01
+},
+"sounds/weapons/fencer/reload/fencer_reload_mid_02": {
+"clip": "karambit_mid",
+"hero": "fencer",
+"max": 2.01
+},
+"sounds/weapons/fencer/reload/fencer_reload_mid_03": {
+"clip": "karambit_mid",
+"hero": "fencer",
+"max": 2.01
+},
+"sounds/weapons/fencer/reload/fencer_reload_start_01": {
+"clip": "karambit_start",
+"hero": "fencer",
+"max": 2.5
+},
+"sounds/weapons/fencer/reload/fencer_reload_start_02": {
+"clip": "karambit_start",
+"hero": "fencer",
+"max": 2.5
+},
+"sounds/weapons/fencer/reload/fencer_reload_start_03": {
+"clip": "karambit_start",
+"hero": "fencer",
+"max": 2.5
+},
+"sounds/weapons/forge/forge_weapon_fire_first_01": {
+"clip": "m249_fire",
+"hero": "forge",
+"max": 0.61
+},
+"sounds/weapons/forge/forge_weapon_fire_first_02": {
+"clip": "m249_fire",
+"hero": "forge",
+"max": 0.61
+},
+"sounds/weapons/forge/forge_weapon_fire_first_03": {
+"clip": "m249_fire",
+"hero": "forge",
+"max": 0.61
+},
+"sounds/weapons/forge/forge_weapon_fire_first_04": {
+"clip": "m249_fire",
+"hero": "forge",
+"max": 0.61
+},
+"sounds/weapons/forge/forge_weapon_fire_first_05": {
+"clip": "m249_fire",
+"hero": "forge",
+"max": 0.61
+},
+"sounds/weapons/forge/forge_weapon_fire_first_06": {
+"clip": "m249_fire",
+"hero": "forge",
+"max": 0.61
+},
+"sounds/weapons/forge/forge_weapon_fire_first_07": {
+"clip": "m249_fire",
+"hero": "forge",
+"max": 0.61
+},
+"sounds/weapons/forge/forge_weapon_fire_first_08": {
+"clip": "m249_fire",
+"hero": "forge",
+"max": 0.61
+},
+"sounds/weapons/forge/forge_weapon_fire_mid_01": {
+"clip": "m249_fire",
+"hero": "forge",
+"max": 0.8
+},
+"sounds/weapons/forge/forge_weapon_fire_mid_02": {
+"clip": "m249_fire",
+"hero": "forge",
+"max": 0.8
+},
+"sounds/weapons/forge/forge_weapon_fire_mid_03": {
+"clip": "m249_fire",
+"hero": "forge",
+"max": 0.8
+},
+"sounds/weapons/forge/forge_weapon_fire_mid_04": {
+"clip": "m249_fire",
+"hero": "forge",
+"max": 0.8
+},
+"sounds/weapons/forge/forge_weapon_fire_mid_05": {
+"clip": "m249_fire",
+"hero": "forge",
+"max": 0.8
+},
+"sounds/weapons/forge/forge_weapon_fire_mid_06": {
+"clip": "m249_fire",
+"hero": "forge",
+"max": 0.8
+},
+"sounds/weapons/forge/forge_weapon_fire_mid_07": {
+"clip": "m249_fire",
+"hero": "forge",
+"max": 0.8
+},
+"sounds/weapons/forge/forge_weapon_fire_mid_08": {
+"clip": "m249_fire",
+"hero": "forge",
+"max": 0.8
+},
+"sounds/weapons/forge/forge_weapon_fire_release_01": {
+"clip": "mute",
+"hero": "forge",
+"max": 0.05
+},
+"sounds/weapons/forge/forge_weapon_fire_release_02": {
+"clip": "mute",
+"hero": "forge",
+"max": 0.05
+},
+"sounds/weapons/forge/forge_weapon_fire_release_03": {
+"clip": "mute",
+"hero": "forge",
+"max": 0.05
+},
+"sounds/weapons/forge/forge_weapon_fire_release_04": {
+"clip": "mute",
+"hero": "forge",
+"max": 0.05
+},
+"sounds/weapons/forge/forge_weapon_fire_release_05": {
+"clip": "mute",
+"hero": "forge",
+"max": 0.05
+},
+"sounds/weapons/forge/forge_weapon_fire_release_06": {
+"clip": "mute",
+"hero": "forge",
+"max": 0.05
+},
+"sounds/weapons/forge/forge_weapon_fire_release_07": {
+"clip": "mute",
+"hero": "forge",
+"max": 0.05
+},
+"sounds/weapons/forge/forge_weapon_fire_release_08": {
+"clip": "mute",
+"hero": "forge",
+"max": 0.05
+},
+"sounds/weapons/forge/forge_weapon_fire_tail_01": {
+"clip": "mute",
+"hero": "forge",
+"max": 0.05
+},
+"sounds/weapons/forge/forge_weapon_fire_tail_02": {
+"clip": "mute",
+"hero": "forge",
+"max": 0.05
+},
+"sounds/weapons/forge/forge_weapon_fire_tail_03": {
+"clip": "mute",
+"hero": "forge",
+"max": 0.05
+},
+"sounds/weapons/forge/forge_weapon_fire_tail_04": {
+"clip": "mute",
+"hero": "forge",
+"max": 0.05
+},
+"sounds/weapons/forge/forge_weapon_fire_tail_05": {
+"clip": "mute",
+"hero": "forge",
+"max": 0.05
+},
+"sounds/weapons/forge/forge_weapon_fire_tail_06": {
+"clip": "mute",
+"hero": "forge",
+"max": 0.05
+},
+"sounds/weapons/forge/forge_weapon_fire_tail_07": {
+"clip": "mute",
+"hero": "forge",
+"max": 0.05
+},
+"sounds/weapons/forge/forge_weapon_fire_tail_08": {
+"clip": "mute",
+"hero": "forge",
+"max": 0.05
+},
+"sounds/weapons/forge/mcginnis_wpn_last_shot_01": {
+"clip": "mute",
+"hero": "forge",
+"max": 0.05
+},
+"sounds/weapons/forge/reload/mcginnis_wpn_reload_end_01": {
+"clip": "m249_end",
+"hero": "forge",
+"max": 1.31
+},
+"sounds/weapons/forge/reload/mcginnis_wpn_reload_end_02": {
+"clip": "m249_end",
+"hero": "forge",
+"max": 1.31
+},
+"sounds/weapons/forge/reload/mcginnis_wpn_reload_end_03": {
+"clip": "m249_end",
+"hero": "forge",
+"max": 1.31
+},
+"sounds/weapons/forge/reload/mcginnis_wpn_reload_mid_01": {
+"clip": "m249_mid",
+"hero": "forge",
+"max": 1.59
+},
+"sounds/weapons/forge/reload/mcginnis_wpn_reload_mid_02": {
+"clip": "m249_mid",
+"hero": "forge",
+"max": 1.59
+},
+"sounds/weapons/forge/reload/mcginnis_wpn_reload_mid_03": {
+"clip": "m249_mid",
+"hero": "forge",
+"max": 1.59
+},
+"sounds/weapons/forge/reload/mcginnis_wpn_reload_start_01": {
+"clip": "m249_start",
+"hero": "forge",
+"max": 1.38
+},
+"sounds/weapons/forge/reload/mcginnis_wpn_reload_start_02": {
+"clip": "m249_start",
+"hero": "forge",
+"max": 1.38
+},
+"sounds/weapons/forge/reload/mcginnis_wpn_reload_start_03": {
+"clip": "m249_start",
+"hero": "forge",
+"max": 1.38
+},
+"sounds/weapons/frank/frank_weapon_fire_first_01": {
+"clip": "glock_fire",
+"hero": "frank",
+"max": 0.71
+},
+"sounds/weapons/frank/frank_weapon_fire_first_02": {
+"clip": "glock_fire",
+"hero": "frank",
+"max": 0.71
+},
+"sounds/weapons/frank/frank_weapon_fire_first_03": {
+"clip": "glock_fire",
+"hero": "frank",
+"max": 0.71
+},
+"sounds/weapons/frank/frank_weapon_fire_first_04": {
+"clip": "glock_fire",
+"hero": "frank",
+"max": 0.71
+},
+"sounds/weapons/frank/frank_weapon_fire_first_05": {
+"clip": "glock_fire",
+"hero": "frank",
+"max": 0.71
+},
+"sounds/weapons/frank/frank_weapon_fire_main_01": {
+"clip": "glock_fire",
+"hero": "frank",
+"max": 0.8
+},
+"sounds/weapons/frank/frank_weapon_fire_main_02": {
+"clip": "glock_fire",
+"hero": "frank",
+"max": 0.8
+},
+"sounds/weapons/frank/frank_weapon_fire_main_03": {
+"clip": "glock_fire",
+"hero": "frank",
+"max": 0.8
+},
+"sounds/weapons/frank/frank_weapon_fire_main_04": {
+"clip": "glock_fire",
+"hero": "frank",
+"max": 0.8
+},
+"sounds/weapons/frank/frank_weapon_fire_main_05": {
+"clip": "glock_fire",
+"hero": "frank",
+"max": 0.8
+},
+"sounds/weapons/frank/frank_weapon_fire_tail_01": {
+"clip": "mute",
+"hero": "frank",
+"max": 0.05
+},
+"sounds/weapons/frank/frank_weapon_fire_tail_02": {
+"clip": "mute",
+"hero": "frank",
+"max": 0.05
+},
+"sounds/weapons/frank/frank_weapon_fire_tail_03": {
+"clip": "mute",
+"hero": "frank",
+"max": 0.05
+},
+"sounds/weapons/frank/frank_weapon_fire_tail_04": {
+"clip": "mute",
+"hero": "frank",
+"max": 0.05
+},
+"sounds/weapons/frank/frank_weapon_fire_tail_05": {
+"clip": "mute",
+"hero": "frank",
+"max": 0.05
+},
+"sounds/weapons/frank/frank_wpn_last_shot_01": {
+"clip": "mute",
+"hero": "frank",
+"max": 0.05
+},
+"sounds/weapons/frank/reload/frank_wpn_reload_end_01": {
+"clip": "glock_end",
+"hero": "frank",
+"max": 0.53
+},
+"sounds/weapons/frank/reload/frank_wpn_reload_end_02": {
+"clip": "glock_end",
+"hero": "frank",
+"max": 0.53
+},
+"sounds/weapons/frank/reload/frank_wpn_reload_end_03": {
+"clip": "glock_end",
+"hero": "frank",
+"max": 0.53
+},
+"sounds/weapons/frank/reload/frank_wpn_reload_mid1_01": {
+"clip": "glock_mid1",
+"hero": "frank",
+"max": 0.76
+},
+"sounds/weapons/frank/reload/frank_wpn_reload_mid1_02": {
+"clip": "glock_mid1",
+"hero": "frank",
+"max": 0.76
+},
+"sounds/weapons/frank/reload/frank_wpn_reload_mid1_03": {
+"clip": "glock_mid1",
+"hero": "frank",
+"max": 0.76
+},
+"sounds/weapons/frank/reload/frank_wpn_reload_mid2_01": {
+"clip": "glock_mid2",
+"hero": "frank",
+"max": 0.92
+},
+"sounds/weapons/frank/reload/frank_wpn_reload_mid2_02": {
+"clip": "glock_mid2",
+"hero": "frank",
+"max": 0.92
+},
+"sounds/weapons/frank/reload/frank_wpn_reload_mid2_03": {
+"clip": "glock_mid2",
+"hero": "frank",
+"max": 0.92
+},
+"sounds/weapons/frank/reload/frank_wpn_reload_start_01": {
+"clip": "glock_start",
+"hero": "frank",
+"max": 0.97
+},
+"sounds/weapons/frank/reload/frank_wpn_reload_start_02": {
+"clip": "glock_start",
+"hero": "frank",
+"max": 0.97
+},
+"sounds/weapons/frank/reload/frank_wpn_reload_start_03": {
+"clip": "glock_start",
+"hero": "frank",
+"max": 0.97
+},
+"sounds/weapons/geist/geist_wpn_fire_first_01": {
+"clip": "r8_fire",
+"hero": "geist",
+"max": 1.6
+},
+"sounds/weapons/geist/geist_wpn_fire_first_02": {
+"clip": "r8_fire",
+"hero": "geist",
+"max": 1.6
+},
+"sounds/weapons/geist/geist_wpn_fire_first_03": {
+"clip": "r8_fire",
+"hero": "geist",
+"max": 1.6
+},
+"sounds/weapons/geist/geist_wpn_fire_first_04": {
+"clip": "r8_fire",
+"hero": "geist",
+"max": 1.6
+},
+"sounds/weapons/geist/geist_wpn_fire_first_05": {
+"clip": "r8_fire",
+"hero": "geist",
+"max": 1.6
+},
+"sounds/weapons/geist/geist_wpn_fire_first_06": {
+"clip": "r8_fire",
+"hero": "geist",
+"max": 1.6
+},
+"sounds/weapons/geist/geist_wpn_fire_main_01": {
+"clip": "r8_fire",
+"hero": "geist",
+"max": 1.6
+},
+"sounds/weapons/geist/geist_wpn_fire_main_02": {
+"clip": "r8_fire",
+"hero": "geist",
+"max": 1.6
+},
+"sounds/weapons/geist/geist_wpn_fire_main_03": {
+"clip": "r8_fire",
+"hero": "geist",
+"max": 1.6
+},
+"sounds/weapons/geist/geist_wpn_fire_main_04": {
+"clip": "r8_fire",
+"hero": "geist",
+"max": 1.6
+},
+"sounds/weapons/geist/geist_wpn_fire_main_05": {
+"clip": "r8_fire",
+"hero": "geist",
+"max": 1.6
+},
+"sounds/weapons/geist/geist_wpn_fire_main_06": {
+"clip": "r8_fire",
+"hero": "geist",
+"max": 1.6
+},
+"sounds/weapons/geist/geist_wpn_tail_ext_01": {
+"clip": "mute",
+"hero": "geist",
+"max": 0.05
+},
+"sounds/weapons/geist/geist_wpn_tail_ext_02": {
+"clip": "mute",
+"hero": "geist",
+"max": 0.05
+},
+"sounds/weapons/geist/geist_wpn_tail_ext_03": {
+"clip": "mute",
+"hero": "geist",
+"max": 0.05
+},
+"sounds/weapons/geist/geist_wpn_tail_ext_04": {
+"clip": "mute",
+"hero": "geist",
+"max": 0.05
+},
+"sounds/weapons/geist/geist_wpn_tail_ext_05": {
+"clip": "mute",
+"hero": "geist",
+"max": 0.05
+},
+"sounds/weapons/geist/geist_wpn_tail_ext_06": {
+"clip": "mute",
+"hero": "geist",
+"max": 0.05
+},
+"sounds/weapons/geist/reload/geist_wpn_reload_end_01": {
+"clip": "r8_end",
+"hero": "geist",
+"max": 0.47
+},
+"sounds/weapons/geist/reload/geist_wpn_reload_end_02": {
+"clip": "r8_end",
+"hero": "geist",
+"max": 0.47
+},
+"sounds/weapons/geist/reload/geist_wpn_reload_end_03": {
+"clip": "r8_end",
+"hero": "geist",
+"max": 0.47
+},
+"sounds/weapons/geist/reload/geist_wpn_reload_mid_01": {
+"clip": "r8_mid",
+"hero": "geist",
+"max": 0.56
+},
+"sounds/weapons/geist/reload/geist_wpn_reload_mid_02": {
+"clip": "r8_mid",
+"hero": "geist",
+"max": 0.56
+},
+"sounds/weapons/geist/reload/geist_wpn_reload_mid_03": {
+"clip": "r8_mid",
+"hero": "geist",
+"max": 0.56
+},
+"sounds/weapons/geist/reload/geist_wpn_reload_start_01": {
+"clip": "r8_start",
+"hero": "geist",
+"max": 1.54
+},
+"sounds/weapons/geist/reload/geist_wpn_reload_start_02": {
+"clip": "r8_start",
+"hero": "geist",
+"max": 1.54
+},
+"sounds/weapons/geist/reload/geist_wpn_reload_start_03": {
+"clip": "r8_start",
+"hero": "geist",
+"max": 1.54
+},
+"sounds/weapons/gigawatt/gigawatt_weapon_fire_01": {
+"clip": "famas_fire",
+"hero": "gigawatt",
+"max": 0.8
+},
+"sounds/weapons/gigawatt/gigawatt_weapon_fire_02": {
+"clip": "famas_fire",
+"hero": "gigawatt",
+"max": 0.8
+},
+"sounds/weapons/gigawatt/gigawatt_weapon_fire_03": {
+"clip": "famas_fire",
+"hero": "gigawatt",
+"max": 0.8
+},
+"sounds/weapons/gigawatt/gigawatt_weapon_fire_04": {
+"clip": "famas_fire",
+"hero": "gigawatt",
+"max": 0.8
+},
+"sounds/weapons/gigawatt/gigawatt_weapon_fire_05": {
+"clip": "famas_fire",
+"hero": "gigawatt",
+"max": 0.8
+},
+"sounds/weapons/gigawatt/gigawatt_weapon_fire_06": {
+"clip": "famas_fire",
+"hero": "gigawatt",
+"max": 0.8
+},
+"sounds/weapons/gigawatt/gigawatt_weapon_fire_07": {
+"clip": "famas_fire",
+"hero": "gigawatt",
+"max": 0.8
+},
+"sounds/weapons/gigawatt/reload/seven_wpn_reload_end_01": {
+"clip": "famas_end",
+"hero": "gigawatt",
+"max": 0.84
+},
+"sounds/weapons/gigawatt/reload/seven_wpn_reload_end_02": {
+"clip": "famas_end",
+"hero": "gigawatt",
+"max": 0.84
+},
+"sounds/weapons/gigawatt/reload/seven_wpn_reload_end_03": {
+"clip": "famas_end",
+"hero": "gigawatt",
+"max": 0.84
+},
+"sounds/weapons/gigawatt/reload/seven_wpn_reload_mid_01": {
+"clip": "famas_mid",
+"hero": "gigawatt",
+"max": 1.05
+},
+"sounds/weapons/gigawatt/reload/seven_wpn_reload_mid_02": {
+"clip": "famas_mid",
+"hero": "gigawatt",
+"max": 1.05
+},
+"sounds/weapons/gigawatt/reload/seven_wpn_reload_mid_03": {
+"clip": "famas_mid",
+"hero": "gigawatt",
+"max": 1.05
+},
+"sounds/weapons/gigawatt/reload/seven_wpn_reload_start_01": {
+"clip": "famas_start",
+"hero": "gigawatt",
+"max": 1.32
+},
+"sounds/weapons/gigawatt/reload/seven_wpn_reload_start_02": {
+"clip": "famas_start",
+"hero": "gigawatt",
+"max": 1.32
+},
+"sounds/weapons/gigawatt/reload/seven_wpn_reload_start_03": {
+"clip": "famas_start",
+"hero": "gigawatt",
+"max": 1.32
+},
+"sounds/weapons/gigawatt/seven_wpn_last_shot_01": {
+"clip": "mute",
+"hero": "gigawatt",
+"max": 0.05
+},
+"sounds/weapons/haze/haze_weapon_fire_01": {
+"clip": "mp5_fire",
+"hero": "haze",
+"max": 0.8
+},
+"sounds/weapons/haze/haze_weapon_fire_02": {
+"clip": "mp5_fire",
+"hero": "haze",
+"max": 0.8
+},
+"sounds/weapons/haze/haze_weapon_fire_03": {
+"clip": "mp5_fire",
+"hero": "haze",
+"max": 0.8
+},
+"sounds/weapons/haze/haze_weapon_fire_04": {
+"clip": "mp5_fire",
+"hero": "haze",
+"max": 0.8
+},
+"sounds/weapons/haze/haze_weapon_fire_05": {
+"clip": "mp5_fire",
+"hero": "haze",
+"max": 0.8
+},
+"sounds/weapons/haze/haze_weapon_fire_06": {
+"clip": "mp5_fire",
+"hero": "haze",
+"max": 0.8
+},
+"sounds/weapons/haze/haze_weapon_fire_first_01": {
+"clip": "mp5_fire",
+"hero": "haze",
+"max": 0.52
+},
+"sounds/weapons/haze/haze_weapon_fire_first_02": {
+"clip": "mp5_fire",
+"hero": "haze",
+"max": 0.52
+},
+"sounds/weapons/haze/haze_weapon_fire_first_03": {
+"clip": "mp5_fire",
+"hero": "haze",
+"max": 0.52
+},
+"sounds/weapons/haze/haze_weapon_fire_first_04": {
+"clip": "mp5_fire",
+"hero": "haze",
+"max": 0.52
+},
+"sounds/weapons/haze/haze_weapon_fire_first_05": {
+"clip": "mp5_fire",
+"hero": "haze",
+"max": 0.52
+},
+"sounds/weapons/haze/haze_weapon_fire_first_06": {
+"clip": "mp5_fire",
+"hero": "haze",
+"max": 0.52
+},
+"sounds/weapons/haze/haze_weapon_fire_release_01": {
+"clip": "mute",
+"hero": "haze",
+"max": 0.05
+},
+"sounds/weapons/haze/haze_weapon_fire_release_02": {
+"clip": "mute",
+"hero": "haze",
+"max": 0.05
+},
+"sounds/weapons/haze/haze_weapon_fire_release_03": {
+"clip": "mute",
+"hero": "haze",
+"max": 0.05
+},
+"sounds/weapons/haze/haze_weapon_fire_release_04": {
+"clip": "mute",
+"hero": "haze",
+"max": 0.05
+},
+"sounds/weapons/haze/haze_weapon_fire_release_05": {
+"clip": "mute",
+"hero": "haze",
+"max": 0.05
+},
+"sounds/weapons/haze/haze_weapon_fire_release_06": {
+"clip": "mute",
+"hero": "haze",
+"max": 0.05
+},
+"sounds/weapons/haze/haze_weapon_fire_tail_01": {
+"clip": "mute",
+"hero": "haze",
+"max": 0.05
+},
+"sounds/weapons/haze/haze_weapon_fire_tail_02": {
+"clip": "mute",
+"hero": "haze",
+"max": 0.05
+},
+"sounds/weapons/haze/haze_weapon_fire_tail_03": {
+"clip": "mute",
+"hero": "haze",
+"max": 0.05
+},
+"sounds/weapons/haze/haze_weapon_fire_tail_04": {
+"clip": "mute",
+"hero": "haze",
+"max": 0.05
+},
+"sounds/weapons/haze/haze_weapon_fire_tail_05": {
+"clip": "mute",
+"hero": "haze",
+"max": 0.05
+},
+"sounds/weapons/haze/haze_weapon_fire_tail_06": {
+"clip": "mute",
+"hero": "haze",
+"max": 0.05
+},
+"sounds/weapons/haze/haze_wpn_last_shot_01": {
+"clip": "mute",
+"hero": "haze",
+"max": 0.05
+},
+"sounds/weapons/haze/reload/haze_wpn_reload_end_01": {
+"clip": "mp5_end",
+"hero": "haze",
+"max": 0.52
+},
+"sounds/weapons/haze/reload/haze_wpn_reload_end_02": {
+"clip": "mp5_end",
+"hero": "haze",
+"max": 0.52
+},
+"sounds/weapons/haze/reload/haze_wpn_reload_end_03": {
+"clip": "mp5_end",
+"hero": "haze",
+"max": 0.52
+},
+"sounds/weapons/haze/reload/haze_wpn_reload_mid_01": {
+"clip": "mp5_mid",
+"hero": "haze",
+"max": 0.74
+},
+"sounds/weapons/haze/reload/haze_wpn_reload_mid_02": {
+"clip": "mp5_mid",
+"hero": "haze",
+"max": 0.74
+},
+"sounds/weapons/haze/reload/haze_wpn_reload_mid_03": {
+"clip": "mp5_mid",
+"hero": "haze",
+"max": 0.74
+},
+"sounds/weapons/haze/reload/haze_wpn_reload_start_01": {
+"clip": "mp5_start",
+"hero": "haze",
+"max": 1.05
+},
+"sounds/weapons/haze/reload/haze_wpn_reload_start_02": {
+"clip": "mp5_start",
+"hero": "haze",
+"max": 1.05
+},
+"sounds/weapons/haze/reload/haze_wpn_reload_start_03": {
+"clip": "mp5_start",
+"hero": "haze",
+"max": 1.05
+},
+"sounds/weapons/hornet/reload/vindicta_wpn_reload_end_01": {
+"clip": "g3sg1_end",
+"hero": "hornet",
+"max": 0.52
+},
+"sounds/weapons/hornet/reload/vindicta_wpn_reload_end_02": {
+"clip": "g3sg1_end",
+"hero": "hornet",
+"max": 0.52
+},
+"sounds/weapons/hornet/reload/vindicta_wpn_reload_end_03": {
+"clip": "g3sg1_end",
+"hero": "hornet",
+"max": 0.52
+},
+"sounds/weapons/hornet/reload/vindicta_wpn_reload_mid_01": {
+"clip": "g3sg1_mid",
+"hero": "hornet",
+"max": 0.69
+},
+"sounds/weapons/hornet/reload/vindicta_wpn_reload_mid_02": {
+"clip": "g3sg1_mid",
+"hero": "hornet",
+"max": 0.69
+},
+"sounds/weapons/hornet/reload/vindicta_wpn_reload_mid_03": {
+"clip": "g3sg1_mid",
+"hero": "hornet",
+"max": 0.69
+},
+"sounds/weapons/hornet/reload/vindicta_wpn_reload_start_01": {
+"clip": "g3sg1_start",
+"hero": "hornet",
+"max": 2.11
+},
+"sounds/weapons/hornet/reload/vindicta_wpn_reload_start_02": {
+"clip": "g3sg1_start",
+"hero": "hornet",
+"max": 2.11
+},
+"sounds/weapons/hornet/reload/vindicta_wpn_reload_start_03": {
+"clip": "g3sg1_start",
+"hero": "hornet",
+"max": 2.11
+},
+"sounds/weapons/hornet/vindicta_wpn_fire_first_01": {
+"clip": "g3sg1_fire",
+"hero": "hornet",
+"max": 0.8
+},
+"sounds/weapons/hornet/vindicta_wpn_fire_first_02": {
+"clip": "g3sg1_fire",
+"hero": "hornet",
+"max": 0.8
+},
+"sounds/weapons/hornet/vindicta_wpn_fire_first_03": {
+"clip": "g3sg1_fire",
+"hero": "hornet",
+"max": 0.8
+},
+"sounds/weapons/hornet/vindicta_wpn_fire_first_04": {
+"clip": "g3sg1_fire",
+"hero": "hornet",
+"max": 0.8
+},
+"sounds/weapons/hornet/vindicta_wpn_fire_first_05": {
+"clip": "g3sg1_fire",
+"hero": "hornet",
+"max": 0.8
+},
+"sounds/weapons/hornet/vindicta_wpn_fire_main_01": {
+"clip": "g3sg1_fire",
+"hero": "hornet",
+"max": 0.8
+},
+"sounds/weapons/hornet/vindicta_wpn_fire_main_02": {
+"clip": "g3sg1_fire",
+"hero": "hornet",
+"max": 0.8
+},
+"sounds/weapons/hornet/vindicta_wpn_fire_main_03": {
+"clip": "g3sg1_fire",
+"hero": "hornet",
+"max": 0.8
+},
+"sounds/weapons/hornet/vindicta_wpn_fire_main_04": {
+"clip": "g3sg1_fire",
+"hero": "hornet",
+"max": 0.8
+},
+"sounds/weapons/hornet/vindicta_wpn_fire_main_05": {
+"clip": "g3sg1_fire",
+"hero": "hornet",
+"max": 0.8
+},
+"sounds/weapons/hornet/vindicta_wpn_fire_tail_ext_01": {
+"clip": "mute",
+"hero": "hornet",
+"max": 0.05
+},
+"sounds/weapons/hornet/vindicta_wpn_fire_tail_ext_02": {
+"clip": "mute",
+"hero": "hornet",
+"max": 0.05
+},
+"sounds/weapons/hornet/vindicta_wpn_fire_tail_ext_03": {
+"clip": "mute",
+"hero": "hornet",
+"max": 0.05
+},
+"sounds/weapons/hornet/vindicta_wpn_fire_tail_ext_04": {
+"clip": "mute",
+"hero": "hornet",
+"max": 0.05
+},
+"sounds/weapons/hornet/vindicta_wpn_fire_tail_ext_05": {
+"clip": "mute",
+"hero": "hornet",
+"max": 0.05
+},
+"sounds/weapons/hornet/vindicta_wpn_last_shot_01": {
+"clip": "mute",
+"hero": "werewolf",
+"max": 0.05
+},
+"sounds/weapons/krill/fire/digger_weapon_fire_01": {
+"clip": "xm1014_fire",
+"hero": "krill",
+"max": 0.8
+},
+"sounds/weapons/krill/fire/digger_weapon_fire_02": {
+"clip": "xm1014_fire",
+"hero": "krill",
+"max": 0.8
+},
+"sounds/weapons/krill/fire/digger_weapon_fire_03": {
+"clip": "xm1014_fire",
+"hero": "krill",
+"max": 0.8
+},
+"sounds/weapons/krill/fire/digger_weapon_fire_04": {
+"clip": "xm1014_fire",
+"hero": "krill",
+"max": 0.8
+},
+"sounds/weapons/krill/fire/digger_weapon_fire_05": {
+"clip": "xm1014_fire",
+"hero": "krill",
+"max": 0.8
+},
+"sounds/weapons/krill/fire/digger_weapon_fire_06": {
+"clip": "xm1014_fire",
+"hero": "krill",
+"max": 0.8
+},
+"sounds/weapons/krill/mokrill_wpn_last_shot_01": {
+"clip": "mute",
+"hero": "krill",
+"max": 0.05
+},
+"sounds/weapons/krill/reload/mokrill_wpn_reload_end_01": {
+"clip": "xm1014_end",
+"hero": "krill",
+"max": 0.34
+},
+"sounds/weapons/krill/reload/mokrill_wpn_reload_end_02": {
+"clip": "xm1014_end",
+"hero": "krill",
+"max": 0.34
+},
+"sounds/weapons/krill/reload/mokrill_wpn_reload_end_03": {
+"clip": "xm1014_end",
+"hero": "krill",
+"max": 0.34
+},
+"sounds/weapons/krill/reload/mokrill_wpn_reload_mid_01": {
+"clip": "xm1014_mid",
+"hero": "krill",
+"max": 0.45
+},
+"sounds/weapons/krill/reload/mokrill_wpn_reload_mid_02": {
+"clip": "xm1014_mid",
+"hero": "krill",
+"max": 0.45
+},
+"sounds/weapons/krill/reload/mokrill_wpn_reload_mid_03": {
+"clip": "xm1014_mid",
+"hero": "krill",
+"max": 0.45
+},
+"sounds/weapons/krill/reload/mokrill_wpn_reload_start_01": {
+"clip": "xm1014_start",
+"hero": "krill",
+"max": 1.13
+},
+"sounds/weapons/krill/reload/mokrill_wpn_reload_start_02": {
+"clip": "xm1014_start",
+"hero": "krill",
+"max": 1.13
+},
+"sounds/weapons/krill/reload/mokrill_wpn_reload_start_03": {
+"clip": "xm1014_start",
+"hero": "krill",
+"max": 1.13
+},
+"sounds/weapons/lash/lash_weapon_fire_01": {
+"clip": "famas_fire",
+"hero": "lash",
+"max": 0.8
+},
+"sounds/weapons/lash/lash_weapon_fire_02": {
+"clip": "famas_fire",
+"hero": "lash",
+"max": 0.8
+},
+"sounds/weapons/lash/lash_weapon_fire_03": {
+"clip": "famas_fire",
+"hero": "lash",
+"max": 0.8
+},
+"sounds/weapons/lash/lash_weapon_fire_04": {
+"clip": "famas_fire",
+"hero": "lash",
+"max": 0.8
+},
+"sounds/weapons/lash/lash_weapon_fire_05": {
+"clip": "famas_fire",
+"hero": "lash",
+"max": 0.8
+},
+"sounds/weapons/lash/lash_weapon_fire_06": {
+"clip": "famas_fire",
+"hero": "lash",
+"max": 0.8
+},
+"sounds/weapons/lash/lash_weapon_fire_07": {
+"clip": "famas_fire",
+"hero": "lash",
+"max": 0.8
+},
+"sounds/weapons/lash/lash_weapon_fire_08": {
+"clip": "famas_fire",
+"hero": "lash",
+"max": 0.8
+},
+"sounds/weapons/lash/lash_wpn_last_shot_01": {
+"clip": "mute",
+"hero": "lash",
+"max": 0.05
+},
+"sounds/weapons/lash/reload/lash_wpn_reload_end_01": {
+"clip": "famas_end",
+"hero": "lash",
+"max": 0.43
+},
+"sounds/weapons/lash/reload/lash_wpn_reload_end_02": {
+"clip": "famas_end",
+"hero": "lash",
+"max": 0.43
+},
+"sounds/weapons/lash/reload/lash_wpn_reload_end_03": {
+"clip": "famas_end",
+"hero": "lash",
+"max": 0.43
+},
+"sounds/weapons/lash/reload/lash_wpn_reload_mid_01": {
+"clip": "famas_mid",
+"hero": "lash",
+"max": 0.44
+},
+"sounds/weapons/lash/reload/lash_wpn_reload_mid_02": {
+"clip": "famas_mid",
+"hero": "lash",
+"max": 0.44
+},
+"sounds/weapons/lash/reload/lash_wpn_reload_mid_03": {
+"clip": "famas_mid",
+"hero": "lash",
+"max": 0.44
+},
+"sounds/weapons/lash/reload/lash_wpn_reload_start_01": {
+"clip": "famas_start",
+"hero": "lash",
+"max": 1.16
+},
+"sounds/weapons/lash/reload/lash_wpn_reload_start_02": {
+"clip": "famas_start",
+"hero": "lash",
+"max": 1.16
+},
+"sounds/weapons/lash/reload/lash_wpn_reload_start_03": {
+"clip": "famas_start",
+"hero": "lash",
+"max": 1.16
+},
+"sounds/weapons/mirage/mirage_weapon_fire_01": {
+"clip": "fiveseven_fire",
+"hero": "mirage",
+"max": 1.6
+},
+"sounds/weapons/mirage/mirage_weapon_fire_02": {
+"clip": "fiveseven_fire",
+"hero": "mirage",
+"max": 1.6
+},
+"sounds/weapons/mirage/mirage_weapon_fire_03": {
+"clip": "fiveseven_fire",
+"hero": "mirage",
+"max": 1.6
+},
+"sounds/weapons/mirage/mirage_weapon_fire_04": {
+"clip": "fiveseven_fire",
+"hero": "mirage",
+"max": 1.6
+},
+"sounds/weapons/mirage/mirage_weapon_fire_05": {
+"clip": "fiveseven_fire",
+"hero": "mirage",
+"max": 1.6
+},
+"sounds/weapons/mirage/mirage_weapon_fire_06": {
+"clip": "fiveseven_fire",
+"hero": "mirage",
+"max": 1.6
+},
+"sounds/weapons/mirage/mirage_wpn_last_shot_01": {
+"clip": "mute",
+"hero": "mirage",
+"max": 0.05
+},
+"sounds/weapons/mirage/reload/mirage_wpn_reload_end_01": {
+"clip": "fiveseven_end",
+"hero": "mirage",
+"max": 0.44
+},
+"sounds/weapons/mirage/reload/mirage_wpn_reload_end_02": {
+"clip": "fiveseven_end",
+"hero": "mirage",
+"max": 0.44
+},
+"sounds/weapons/mirage/reload/mirage_wpn_reload_end_03": {
+"clip": "fiveseven_end",
+"hero": "mirage",
+"max": 0.44
+},
+"sounds/weapons/mirage/reload/mirage_wpn_reload_mid_01": {
+"clip": "fiveseven_mid",
+"hero": "mirage",
+"max": 0.26
+},
+"sounds/weapons/mirage/reload/mirage_wpn_reload_mid_02": {
+"clip": "fiveseven_mid",
+"hero": "mirage",
+"max": 0.26
+},
+"sounds/weapons/mirage/reload/mirage_wpn_reload_mid_03": {
+"clip": "fiveseven_mid",
+"hero": "mirage",
+"max": 0.26
+},
+"sounds/weapons/mirage/reload/mirage_wpn_reload_start_01": {
+"clip": "fiveseven_start",
+"hero": "mirage",
+"max": 2.07
+},
+"sounds/weapons/mirage/reload/mirage_wpn_reload_start_02": {
+"clip": "fiveseven_start",
+"hero": "mirage",
+"max": 2.07
+},
+"sounds/weapons/mirage/reload/mirage_wpn_reload_start_03": {
+"clip": "fiveseven_start",
+"hero": "mirage",
+"max": 2.07
+},
+"sounds/weapons/nurse/nurse_weapon_fire_main_01": {
+"clip": "usp_fire",
+"hero": "nurse",
+"max": 1.54
+},
+"sounds/weapons/nurse/nurse_weapon_fire_main_02": {
+"clip": "usp_fire",
+"hero": "nurse",
+"max": 1.54
+},
+"sounds/weapons/nurse/nurse_weapon_fire_main_03": {
+"clip": "usp_fire",
+"hero": "nurse",
+"max": 1.54
+},
+"sounds/weapons/nurse/nurse_weapon_fire_main_04": {
+"clip": "usp_fire",
+"hero": "nurse",
+"max": 1.54
+},
+"sounds/weapons/nurse/nurse_weapon_fire_tail_01": {
+"clip": "mute",
+"hero": "nurse",
+"max": 0.05
+},
+"sounds/weapons/nurse/nurse_weapon_fire_tail_02": {
+"clip": "mute",
+"hero": "nurse",
+"max": 0.05
+},
+"sounds/weapons/nurse/nurse_weapon_fire_tail_03": {
+"clip": "mute",
+"hero": "nurse",
+"max": 0.05
+},
+"sounds/weapons/nurse/nurse_weapon_fire_tail_04": {
+"clip": "mute",
+"hero": "nurse",
+"max": 0.05
+},
+"sounds/weapons/nurse/nurse_weapon_last_shot": {
+"clip": "mute",
+"hero": "nurse",
+"max": 0.05
+},
+"sounds/weapons/nurse/reload/nurse_wpn_reload_end_01": {
+"clip": "usp_end",
+"hero": "nurse",
+"max": 1.3
+},
+"sounds/weapons/nurse/reload/nurse_wpn_reload_mid_01": {
+"clip": "usp_mid",
+"hero": "nurse",
+"max": 2.32
+},
+"sounds/weapons/nurse/reload/nurse_wpn_reload_mid_02": {
+"clip": "usp_mid",
+"hero": "nurse",
+"max": 2.32
+},
+"sounds/weapons/nurse/reload/nurse_wpn_reload_mid_03": {
+"clip": "usp_mid",
+"hero": "nurse",
+"max": 2.32
+},
+"sounds/weapons/nurse/reload/nurse_wpn_reload_start_01": {
+"clip": "usp_start",
+"hero": "nurse",
+"max": 1.55
+},
+"sounds/weapons/nurse/reload/nurse_wpn_reload_start_02": {
+"clip": "usp_start",
+"hero": "nurse",
+"max": 1.55
+},
+"sounds/weapons/nurse/reload/nurse_wpn_reload_start_03": {
+"clip": "usp_start",
+"hero": "nurse",
+"max": 1.55
+},
+"sounds/weapons/orion/archer_weapon_fire_01": {
+"clip": "ssg08_fire",
+"hero": "orion",
+"max": 0.98
+},
+"sounds/weapons/orion/archer_weapon_fire_02": {
+"clip": "ssg08_fire",
+"hero": "orion",
+"max": 0.98
+},
+"sounds/weapons/orion/archer_weapon_fire_03": {
+"clip": "ssg08_fire",
+"hero": "orion",
+"max": 0.98
+},
+"sounds/weapons/orion/archer_weapon_fire_04": {
+"clip": "ssg08_fire",
+"hero": "orion",
+"max": 0.98
+},
+"sounds/weapons/orion/archer_weapon_fire_05": {
+"clip": "ssg08_fire",
+"hero": "orion",
+"max": 0.98
+},
+"sounds/weapons/orion/archer_weapon_fire_06": {
+"clip": "ssg08_fire",
+"hero": "orion",
+"max": 0.98
+},
+"sounds/weapons/orion/archer_weapon_fire_07": {
+"clip": "ssg08_fire",
+"hero": "orion",
+"max": 0.98
+},
+"sounds/weapons/orion/archer_weapon_fire_08": {
+"clip": "ssg08_fire",
+"hero": "orion",
+"max": 0.98
+},
+"sounds/weapons/orion/greytalon_wpn_last_shot_01": {
+"clip": "mute",
+"hero": "orion",
+"max": 0.05
+},
+"sounds/weapons/orion/reload/greytalon_wpn_reload_end_01": {
+"clip": "ssg08_end",
+"hero": "orion",
+"max": 0.94
+},
+"sounds/weapons/orion/reload/greytalon_wpn_reload_end_02": {
+"clip": "ssg08_end",
+"hero": "orion",
+"max": 0.94
+},
+"sounds/weapons/orion/reload/greytalon_wpn_reload_end_03": {
+"clip": "ssg08_end",
+"hero": "orion",
+"max": 0.94
+},
+"sounds/weapons/orion/reload/greytalon_wpn_reload_start_01": {
+"clip": "ssg08_start",
+"hero": "orion",
+"max": 1.79
+},
+"sounds/weapons/orion/reload/greytalon_wpn_reload_start_02": {
+"clip": "ssg08_start",
+"hero": "orion",
+"max": 1.79
+},
+"sounds/weapons/orion/reload/greytalon_wpn_reload_start_03": {
+"clip": "ssg08_start",
+"hero": "orion",
+"max": 1.79
+},
+"sounds/weapons/pocket/pocket_weapon_fire_01": {
+"clip": "xm1014_fire",
+"hero": "pocket",
+"max": 1.6
+},
+"sounds/weapons/pocket/pocket_weapon_fire_02": {
+"clip": "xm1014_fire",
+"hero": "pocket",
+"max": 1.6
+},
+"sounds/weapons/pocket/pocket_weapon_fire_03": {
+"clip": "xm1014_fire",
+"hero": "pocket",
+"max": 1.6
+},
+"sounds/weapons/pocket/pocket_weapon_fire_04": {
+"clip": "xm1014_fire",
+"hero": "pocket",
+"max": 1.6
+},
+"sounds/weapons/pocket/pocket_weapon_fire_05": {
+"clip": "xm1014_fire",
+"hero": "pocket",
+"max": 1.6
+},
+"sounds/weapons/pocket/pocket_weapon_fire_06": {
+"clip": "xm1014_fire",
+"hero": "pocket",
+"max": 1.6
+},
+"sounds/weapons/pocket/pocket_wpn_last_shot_01": {
+"clip": "mute",
+"hero": "pocket",
+"max": 0.05
+},
+"sounds/weapons/pocket/reload/pocket_wpn_reload_end_01": {
+"clip": "xm1014_end",
+"hero": "pocket",
+"max": 0.88
+},
+"sounds/weapons/pocket/reload/pocket_wpn_reload_end_02": {
+"clip": "xm1014_end",
+"hero": "pocket",
+"max": 0.88
+},
+"sounds/weapons/pocket/reload/pocket_wpn_reload_end_03": {
+"clip": "xm1014_end",
+"hero": "pocket",
+"max": 0.88
+},
+"sounds/weapons/pocket/reload/pocket_wpn_reload_mid_01": {
+"clip": "xm1014_mid",
+"hero": "pocket",
+"max": 0.84
+},
+"sounds/weapons/pocket/reload/pocket_wpn_reload_mid_02": {
+"clip": "xm1014_mid",
+"hero": "pocket",
+"max": 0.84
+},
+"sounds/weapons/pocket/reload/pocket_wpn_reload_mid_03": {
+"clip": "xm1014_mid",
+"hero": "pocket",
+"max": 0.84
+},
+"sounds/weapons/pocket/reload/pocket_wpn_reload_start_01": {
+"clip": "xm1014_start",
+"hero": "pocket",
+"max": 1.26
+},
+"sounds/weapons/pocket/reload/pocket_wpn_reload_start_02": {
+"clip": "xm1014_start",
+"hero": "pocket",
+"max": 1.26
+},
+"sounds/weapons/pocket/reload/pocket_wpn_reload_start_03": {
+"clip": "xm1014_start",
+"hero": "pocket",
+"max": 1.26
+},
+"sounds/weapons/priest/priest_wpn_fire_first_01": {
+"clip": "m4a4_fire",
+"hero": "priest",
+"max": 0.57
+},
+"sounds/weapons/priest/priest_wpn_fire_first_02": {
+"clip": "m4a4_fire",
+"hero": "priest",
+"max": 0.57
+},
+"sounds/weapons/priest/priest_wpn_fire_first_03": {
+"clip": "m4a4_fire",
+"hero": "priest",
+"max": 0.57
+},
+"sounds/weapons/priest/priest_wpn_fire_first_04": {
+"clip": "m4a4_fire",
+"hero": "priest",
+"max": 0.57
+},
+"sounds/weapons/priest/priest_wpn_fire_first_05": {
+"clip": "m4a4_fire",
+"hero": "priest",
+"max": 0.57
+},
+"sounds/weapons/priest/priest_wpn_fire_first_06": {
+"clip": "m4a4_fire",
+"hero": "priest",
+"max": 0.57
+},
+"sounds/weapons/priest/priest_wpn_fire_first_07": {
+"clip": "m4a4_fire",
+"hero": "priest",
+"max": 0.57
+},
+"sounds/weapons/priest/priest_wpn_fire_main_01": {
+"clip": "m4a4_fire",
+"hero": "priest",
+"max": 0.8
+},
+"sounds/weapons/priest/priest_wpn_fire_main_02": {
+"clip": "m4a4_fire",
+"hero": "priest",
+"max": 0.8
+},
+"sounds/weapons/priest/priest_wpn_fire_main_03": {
+"clip": "m4a4_fire",
+"hero": "priest",
+"max": 0.8
+},
+"sounds/weapons/priest/priest_wpn_fire_main_04": {
+"clip": "m4a4_fire",
+"hero": "priest",
+"max": 0.8
+},
+"sounds/weapons/priest/priest_wpn_fire_main_05": {
+"clip": "m4a4_fire",
+"hero": "priest",
+"max": 0.8
+},
+"sounds/weapons/priest/priest_wpn_fire_main_06": {
+"clip": "m4a4_fire",
+"hero": "priest",
+"max": 0.8
+},
+"sounds/weapons/priest/priest_wpn_fire_main_07": {
+"clip": "m4a4_fire",
+"hero": "priest",
+"max": 0.8
+},
+"sounds/weapons/priest/priest_wpn_fire_release_01": {
+"clip": "mute",
+"hero": "priest",
+"max": 0.05
+},
+"sounds/weapons/priest/priest_wpn_fire_release_02": {
+"clip": "mute",
+"hero": "priest",
+"max": 0.05
+},
+"sounds/weapons/priest/priest_wpn_fire_release_03": {
+"clip": "mute",
+"hero": "priest",
+"max": 0.05
+},
+"sounds/weapons/priest/priest_wpn_fire_release_04": {
+"clip": "mute",
+"hero": "priest",
+"max": 0.05
+},
+"sounds/weapons/priest/priest_wpn_fire_release_05": {
+"clip": "mute",
+"hero": "priest",
+"max": 0.05
+},
+"sounds/weapons/priest/priest_wpn_fire_release_06": {
+"clip": "mute",
+"hero": "priest",
+"max": 0.05
+},
+"sounds/weapons/priest/priest_wpn_fire_release_07": {
+"clip": "mute",
+"hero": "priest",
+"max": 0.05
+},
+"sounds/weapons/priest/priest_wpn_fire_tail_01": {
+"clip": "mute",
+"hero": "priest",
+"max": 0.05
+},
+"sounds/weapons/priest/priest_wpn_fire_tail_02": {
+"clip": "mute",
+"hero": "priest",
+"max": 0.05
+},
+"sounds/weapons/priest/priest_wpn_fire_tail_03": {
+"clip": "mute",
+"hero": "priest",
+"max": 0.05
+},
+"sounds/weapons/priest/priest_wpn_fire_tail_04": {
+"clip": "mute",
+"hero": "priest",
+"max": 0.05
+},
+"sounds/weapons/priest/priest_wpn_fire_tail_05": {
+"clip": "mute",
+"hero": "priest",
+"max": 0.05
+},
+"sounds/weapons/priest/priest_wpn_fire_tail_06": {
+"clip": "mute",
+"hero": "priest",
+"max": 0.05
+},
+"sounds/weapons/priest/priest_wpn_fire_tail_07": {
+"clip": "mute",
+"hero": "priest",
+"max": 0.05
+},
+"sounds/weapons/priest/priest_wpn_last_shot_01": {
+"clip": "mute",
+"hero": "priest",
+"max": 0.05
+},
+"sounds/weapons/priest/reload/priest_wpn_reload_end_01": {
+"clip": "m4a4_end",
+"hero": "priest",
+"max": 0.53
+},
+"sounds/weapons/priest/reload/priest_wpn_reload_end_02": {
+"clip": "m4a4_end",
+"hero": "priest",
+"max": 0.53
+},
+"sounds/weapons/priest/reload/priest_wpn_reload_end_03": {
+"clip": "m4a4_end",
+"hero": "priest",
+"max": 0.53
+},
+"sounds/weapons/priest/reload/priest_wpn_reload_mid_01": {
+"clip": "m4a4_mid",
+"hero": "priest",
+"max": 0.97
+},
+"sounds/weapons/priest/reload/priest_wpn_reload_mid_02": {
+"clip": "m4a4_mid",
+"hero": "priest",
+"max": 0.97
+},
+"sounds/weapons/priest/reload/priest_wpn_reload_mid_03": {
+"clip": "m4a4_mid",
+"hero": "priest",
+"max": 0.97
+},
+"sounds/weapons/priest/reload/priest_wpn_reload_start_01": {
+"clip": "m4a4_start",
+"hero": "priest",
+"max": 1.47
+},
+"sounds/weapons/priest/reload/priest_wpn_reload_start_02": {
+"clip": "m4a4_start",
+"hero": "priest",
+"max": 1.47
+},
+"sounds/weapons/priest/reload/priest_wpn_reload_start_03": {
+"clip": "m4a4_start",
+"hero": "priest",
+"max": 1.47
+},
+"sounds/weapons/punkgoat/punkgoat_weapon_fire_first_01": {
+"clip": "ak47_fire",
+"hero": "punkgoat",
+"max": 0.8
+},
+"sounds/weapons/punkgoat/punkgoat_weapon_fire_first_02": {
+"clip": "ak47_fire",
+"hero": "punkgoat",
+"max": 0.8
+},
+"sounds/weapons/punkgoat/punkgoat_weapon_fire_first_03": {
+"clip": "ak47_fire",
+"hero": "punkgoat",
+"max": 0.8
+},
+"sounds/weapons/punkgoat/punkgoat_weapon_fire_first_04": {
+"clip": "ak47_fire",
+"hero": "punkgoat",
+"max": 0.8
+},
+"sounds/weapons/punkgoat/punkgoat_weapon_fire_first_05": {
+"clip": "ak47_fire",
+"hero": "punkgoat",
+"max": 0.8
+},
+"sounds/weapons/punkgoat/punkgoat_weapon_fire_first_06": {
+"clip": "ak47_fire",
+"hero": "punkgoat",
+"max": 0.8
+},
+"sounds/weapons/punkgoat/punkgoat_weapon_fire_main_01": {
+"clip": "ak47_fire",
+"hero": "punkgoat",
+"max": 0.8
+},
+"sounds/weapons/punkgoat/punkgoat_weapon_fire_main_02": {
+"clip": "ak47_fire",
+"hero": "punkgoat",
+"max": 0.8
+},
+"sounds/weapons/punkgoat/punkgoat_weapon_fire_main_03": {
+"clip": "ak47_fire",
+"hero": "punkgoat",
+"max": 0.8
+},
+"sounds/weapons/punkgoat/punkgoat_weapon_fire_main_04": {
+"clip": "ak47_fire",
+"hero": "punkgoat",
+"max": 0.8
+},
+"sounds/weapons/punkgoat/punkgoat_weapon_fire_main_05": {
+"clip": "ak47_fire",
+"hero": "punkgoat",
+"max": 0.8
+},
+"sounds/weapons/punkgoat/punkgoat_weapon_fire_main_06": {
+"clip": "ak47_fire",
+"hero": "punkgoat",
+"max": 0.8
+},
+"sounds/weapons/punkgoat/punkgoat_weapon_fire_tail_01": {
+"clip": "mute",
+"hero": "punkgoat",
+"max": 0.05
+},
+"sounds/weapons/punkgoat/punkgoat_weapon_fire_tail_02": {
+"clip": "mute",
+"hero": "punkgoat",
+"max": 0.05
+},
+"sounds/weapons/punkgoat/punkgoat_weapon_fire_tail_03": {
+"clip": "mute",
+"hero": "punkgoat",
+"max": 0.05
+},
+"sounds/weapons/punkgoat/punkgoat_weapon_fire_tail_04": {
+"clip": "mute",
+"hero": "punkgoat",
+"max": 0.05
+},
+"sounds/weapons/punkgoat/punkgoat_weapon_fire_tail_05": {
+"clip": "mute",
+"hero": "punkgoat",
+"max": 0.05
+},
+"sounds/weapons/punkgoat/punkgoat_weapon_fire_tail_06": {
+"clip": "mute",
+"hero": "punkgoat",
+"max": 0.05
+},
+"sounds/weapons/punkgoat/punkgoat_wpn_last_shot_01": {
+"clip": "mute",
+"hero": "punkgoat",
+"max": 0.05
+},
+"sounds/weapons/punkgoat/reload/punkgoat_wpn_reload_end_01": {
+"clip": "ak47_end",
+"hero": "punkgoat",
+"max": 0.59
+},
+"sounds/weapons/punkgoat/reload/punkgoat_wpn_reload_end_02": {
+"clip": "ak47_end",
+"hero": "punkgoat",
+"max": 0.59
+},
+"sounds/weapons/punkgoat/reload/punkgoat_wpn_reload_end_03": {
+"clip": "ak47_end",
+"hero": "punkgoat",
+"max": 0.59
+},
+"sounds/weapons/punkgoat/reload/punkgoat_wpn_reload_mid_01": {
+"clip": "ak47_mid",
+"hero": "punkgoat",
+"max": 0.74
+},
+"sounds/weapons/punkgoat/reload/punkgoat_wpn_reload_mid_02": {
+"clip": "ak47_mid",
+"hero": "punkgoat",
+"max": 0.74
+},
+"sounds/weapons/punkgoat/reload/punkgoat_wpn_reload_mid_03": {
+"clip": "ak47_mid",
+"hero": "punkgoat",
+"max": 0.74
+},
+"sounds/weapons/punkgoat/reload/punkgoat_wpn_reload_start_01": {
+"clip": "ak47_start",
+"hero": "punkgoat",
+"max": 1.89
+},
+"sounds/weapons/punkgoat/reload/punkgoat_wpn_reload_start_02": {
+"clip": "ak47_start",
+"hero": "punkgoat",
+"max": 1.89
+},
+"sounds/weapons/punkgoat/reload/punkgoat_wpn_reload_start_03": {
+"clip": "ak47_start",
+"hero": "punkgoat",
+"max": 1.89
+},
+"sounds/weapons/ratking/ratking_wpn_fire_first_01": {
+"clip": "sg553_fire",
+"hero": "ratking",
+"max": 0.69
+},
+"sounds/weapons/ratking/ratking_wpn_fire_first_02": {
+"clip": "sg553_fire",
+"hero": "ratking",
+"max": 0.69
+},
+"sounds/weapons/ratking/ratking_wpn_fire_first_03": {
+"clip": "sg553_fire",
+"hero": "ratking",
+"max": 0.69
+},
+"sounds/weapons/ratking/ratking_wpn_fire_first_04": {
+"clip": "sg553_fire",
+"hero": "ratking",
+"max": 0.69
+},
+"sounds/weapons/ratking/ratking_wpn_fire_first_05": {
+"clip": "sg553_fire",
+"hero": "ratking",
+"max": 0.69
+},
+"sounds/weapons/ratking/ratking_wpn_fire_first_06": {
+"clip": "sg553_fire",
+"hero": "ratking",
+"max": 0.69
+},
+"sounds/weapons/ratking/ratking_wpn_fire_main_01": {
+"clip": "sg553_fire",
+"hero": "ratking",
+"max": 0.8
+},
+"sounds/weapons/ratking/ratking_wpn_fire_main_02": {
+"clip": "sg553_fire",
+"hero": "ratking",
+"max": 0.8
+},
+"sounds/weapons/ratking/ratking_wpn_fire_main_03": {
+"clip": "sg553_fire",
+"hero": "ratking",
+"max": 0.8
+},
+"sounds/weapons/ratking/ratking_wpn_fire_main_04": {
+"clip": "sg553_fire",
+"hero": "ratking",
+"max": 0.8
+},
+"sounds/weapons/ratking/ratking_wpn_fire_main_05": {
+"clip": "sg553_fire",
+"hero": "ratking",
+"max": 0.8
+},
+"sounds/weapons/ratking/ratking_wpn_fire_main_06": {
+"clip": "sg553_fire",
+"hero": "ratking",
+"max": 0.8
+},
+"sounds/weapons/ratking/ratking_wpn_fire_release_01": {
+"clip": "mute",
+"hero": "ratking",
+"max": 0.05
+},
+"sounds/weapons/ratking/ratking_wpn_fire_release_02": {
+"clip": "mute",
+"hero": "ratking",
+"max": 0.05
+},
+"sounds/weapons/ratking/ratking_wpn_fire_release_03": {
+"clip": "mute",
+"hero": "ratking",
+"max": 0.05
+},
+"sounds/weapons/ratking/ratking_wpn_fire_release_04": {
+"clip": "mute",
+"hero": "ratking",
+"max": 0.05
+},
+"sounds/weapons/ratking/ratking_wpn_fire_release_05": {
+"clip": "mute",
+"hero": "ratking",
+"max": 0.05
+},
+"sounds/weapons/ratking/ratking_wpn_fire_release_06": {
+"clip": "mute",
+"hero": "ratking",
+"max": 0.05
+},
+"sounds/weapons/ratking/ratking_wpn_fire_tail_01": {
+"clip": "mute",
+"hero": "ratking",
+"max": 0.05
+},
+"sounds/weapons/ratking/ratking_wpn_fire_tail_02": {
+"clip": "mute",
+"hero": "ratking",
+"max": 0.05
+},
+"sounds/weapons/ratking/ratking_wpn_fire_tail_03": {
+"clip": "mute",
+"hero": "ratking",
+"max": 0.05
+},
+"sounds/weapons/ratking/ratking_wpn_fire_tail_04": {
+"clip": "mute",
+"hero": "ratking",
+"max": 0.05
+},
+"sounds/weapons/ratking/ratking_wpn_fire_tail_05": {
+"clip": "mute",
+"hero": "ratking",
+"max": 0.05
+},
+"sounds/weapons/ratking/ratking_wpn_fire_tail_06": {
+"clip": "mute",
+"hero": "ratking",
+"max": 0.05
+},
+"sounds/weapons/ratking/ratking_wpn_fire_tail_int_01": {
+"clip": "mute",
+"hero": "ratking",
+"max": 0.05
+},
+"sounds/weapons/ratking/ratking_wpn_fire_tail_int_02": {
+"clip": "mute",
+"hero": "ratking",
+"max": 0.05
+},
+"sounds/weapons/ratking/ratking_wpn_fire_tail_int_03": {
+"clip": "mute",
+"hero": "ratking",
+"max": 0.05
+},
+"sounds/weapons/ratking/ratking_wpn_fire_tail_int_04": {
+"clip": "mute",
+"hero": "ratking",
+"max": 0.05
+},
+"sounds/weapons/ratking/ratking_wpn_fire_tail_int_05": {
+"clip": "mute",
+"hero": "ratking",
+"max": 0.05
+},
+"sounds/weapons/ratking/ratking_wpn_fire_tail_int_06": {
+"clip": "mute",
+"hero": "ratking",
+"max": 0.05
+},
+"sounds/weapons/ratking/ratking_wpn_last_shot": {
+"clip": "mute",
+"hero": "ratking",
+"max": 0.05
+},
+"sounds/weapons/ratking/reload/ratking_wpn_reload_end_01": {
+"clip": "sg553_end",
+"hero": "ratking",
+"max": 1.08
+},
+"sounds/weapons/ratking/reload/ratking_wpn_reload_end_02": {
+"clip": "sg553_end",
+"hero": "ratking",
+"max": 1.08
+},
+"sounds/weapons/ratking/reload/ratking_wpn_reload_end_03": {
+"clip": "sg553_end",
+"hero": "ratking",
+"max": 1.08
+},
+"sounds/weapons/ratking/reload/ratking_wpn_reload_mid_01": {
+"clip": "sg553_mid",
+"hero": "ratking",
+"max": 1.46
+},
+"sounds/weapons/ratking/reload/ratking_wpn_reload_mid_02": {
+"clip": "sg553_mid",
+"hero": "ratking",
+"max": 1.46
+},
+"sounds/weapons/ratking/reload/ratking_wpn_reload_mid_03": {
+"clip": "sg553_mid",
+"hero": "ratking",
+"max": 1.46
+},
+"sounds/weapons/ratking/reload/ratking_wpn_reload_mid_04": {
+"clip": "sg553_mid",
+"hero": "ratking",
+"max": 1.46
+},
+"sounds/weapons/ratking/reload/ratking_wpn_reload_mid_05": {
+"clip": "sg553_mid",
+"hero": "ratking",
+"max": 1.46
+},
+"sounds/weapons/ratking/reload/ratking_wpn_reload_mid_06": {
+"clip": "sg553_mid",
+"hero": "ratking",
+"max": 1.46
+},
+"sounds/weapons/ratking/reload/ratking_wpn_reload_mid_07": {
+"clip": "sg553_mid",
+"hero": "ratking",
+"max": 1.46
+},
+"sounds/weapons/ratking/reload/ratking_wpn_reload_mid_08": {
+"clip": "sg553_mid",
+"hero": "ratking",
+"max": 1.46
+},
+"sounds/weapons/ratking/reload/ratking_wpn_reload_mid_09": {
+"clip": "sg553_mid",
+"hero": "ratking",
+"max": 1.46
+},
+"sounds/weapons/ratking/reload/ratking_wpn_reload_start_01": {
+"clip": "sg553_start",
+"hero": "ratking",
+"max": 1.89
+},
+"sounds/weapons/ratking/reload/ratking_wpn_reload_start_02": {
+"clip": "sg553_start",
+"hero": "ratking",
+"max": 1.89
+},
+"sounds/weapons/ratking/reload/ratking_wpn_reload_start_03": {
+"clip": "sg553_start",
+"hero": "ratking",
+"max": 1.89
+},
+"sounds/weapons/shiv/reload/shiv_wpn_reload_end_01": {
+"clip": "xm1014_end",
+"hero": "shiv",
+"max": 0.47
+},
+"sounds/weapons/shiv/reload/shiv_wpn_reload_end_02": {
+"clip": "xm1014_end",
+"hero": "shiv",
+"max": 0.47
+},
+"sounds/weapons/shiv/reload/shiv_wpn_reload_end_03": {
+"clip": "xm1014_end",
+"hero": "shiv",
+"max": 0.47
+},
+"sounds/weapons/shiv/reload/shiv_wpn_reload_mid_01": {
+"clip": "xm1014_mid",
+"hero": "shiv",
+"max": 1.38
+},
+"sounds/weapons/shiv/reload/shiv_wpn_reload_mid_02": {
+"clip": "xm1014_mid",
+"hero": "shiv",
+"max": 1.38
+},
+"sounds/weapons/shiv/reload/shiv_wpn_reload_mid_03": {
+"clip": "xm1014_mid",
+"hero": "shiv",
+"max": 1.38
+},
+"sounds/weapons/shiv/reload/shiv_wpn_reload_start_01": {
+"clip": "xm1014_start",
+"hero": "shiv",
+"max": 0.88
+},
+"sounds/weapons/shiv/reload/shiv_wpn_reload_start_02": {
+"clip": "xm1014_start",
+"hero": "shiv",
+"max": 0.88
+},
+"sounds/weapons/shiv/reload/shiv_wpn_reload_start_03": {
+"clip": "xm1014_start",
+"hero": "shiv",
+"max": 0.88
+},
+"sounds/weapons/shiv/shiv_weapon_fire_01": {
+"clip": "xm1014_fire",
+"hero": "shiv",
+"max": 1.6
+},
+"sounds/weapons/shiv/shiv_weapon_fire_02": {
+"clip": "xm1014_fire",
+"hero": "shiv",
+"max": 1.6
+},
+"sounds/weapons/shiv/shiv_weapon_fire_03": {
+"clip": "xm1014_fire",
+"hero": "shiv",
+"max": 1.6
+},
+"sounds/weapons/shiv/shiv_weapon_fire_04": {
+"clip": "xm1014_fire",
+"hero": "shiv",
+"max": 1.6
+},
+"sounds/weapons/shiv/shiv_weapon_fire_05": {
+"clip": "xm1014_fire",
+"hero": "shiv",
+"max": 1.6
+},
+"sounds/weapons/shiv/shiv_weapon_fire_06": {
+"clip": "xm1014_fire",
+"hero": "shiv",
+"max": 1.6
+},
+"sounds/weapons/shiv/shiv_weapon_fire_alt_01": {
+"clip": "xm1014_fire",
+"hero": "shiv",
+"max": 1.6
+},
+"sounds/weapons/shiv/shiv_weapon_fire_alt_02": {
+"clip": "xm1014_fire",
+"hero": "shiv",
+"max": 1.6
+},
+"sounds/weapons/shiv/shiv_weapon_fire_alt_03": {
+"clip": "xm1014_fire",
+"hero": "shiv",
+"max": 1.6
+},
+"sounds/weapons/shiv/shiv_weapon_fire_alt_04": {
+"clip": "xm1014_fire",
+"hero": "shiv",
+"max": 1.6
+},
+"sounds/weapons/shiv/shiv_weapon_fire_alt_05": {
+"clip": "xm1014_fire",
+"hero": "shiv",
+"max": 1.6
+},
+"sounds/weapons/shiv/shiv_weapon_fire_alt_06": {
+"clip": "xm1014_fire",
+"hero": "shiv",
+"max": 1.6
+},
+"sounds/weapons/shiv/shiv_wpn_alt_last_shot_01": {
+"clip": "mute",
+"hero": "shiv",
+"max": 0.05
+},
+"sounds/weapons/shiv/shiv_wpn_last_shot_01": {
+"clip": "mute",
+"hero": "shiv",
+"max": 0.05
+},
+"sounds/weapons/tengu/ivy_weapon_fire_first_01": {
+"clip": "p90_fire",
+"hero": "tengu",
+"max": 0.8
+},
+"sounds/weapons/tengu/ivy_weapon_fire_first_02": {
+"clip": "p90_fire",
+"hero": "tengu",
+"max": 0.8
+},
+"sounds/weapons/tengu/ivy_weapon_fire_first_03": {
+"clip": "p90_fire",
+"hero": "tengu",
+"max": 0.8
+},
+"sounds/weapons/tengu/ivy_weapon_fire_first_04": {
+"clip": "p90_fire",
+"hero": "tengu",
+"max": 0.8
+},
+"sounds/weapons/tengu/ivy_weapon_fire_first_05": {
+"clip": "p90_fire",
+"hero": "tengu",
+"max": 0.8
+},
+"sounds/weapons/tengu/ivy_weapon_fire_first_06": {
+"clip": "p90_fire",
+"hero": "tengu",
+"max": 0.8
+},
+"sounds/weapons/tengu/ivy_weapon_fire_first_07": {
+"clip": "p90_fire",
+"hero": "tengu",
+"max": 0.8
+},
+"sounds/weapons/tengu/ivy_weapon_fire_mid_01": {
+"clip": "p90_fire",
+"hero": "tengu",
+"max": 0.8
+},
+"sounds/weapons/tengu/ivy_weapon_fire_mid_02": {
+"clip": "p90_fire",
+"hero": "tengu",
+"max": 0.8
+},
+"sounds/weapons/tengu/ivy_weapon_fire_mid_03": {
+"clip": "p90_fire",
+"hero": "tengu",
+"max": 0.8
+},
+"sounds/weapons/tengu/ivy_weapon_fire_mid_04": {
+"clip": "p90_fire",
+"hero": "tengu",
+"max": 0.8
+},
+"sounds/weapons/tengu/ivy_weapon_fire_mid_05": {
+"clip": "p90_fire",
+"hero": "tengu",
+"max": 0.8
+},
+"sounds/weapons/tengu/ivy_weapon_fire_mid_06": {
+"clip": "p90_fire",
+"hero": "tengu",
+"max": 0.8
+},
+"sounds/weapons/tengu/ivy_weapon_fire_mid_07": {
+"clip": "p90_fire",
+"hero": "tengu",
+"max": 0.8
+},
+"sounds/weapons/tengu/ivy_weapon_fire_release_01": {
+"clip": "mute",
+"hero": "tengu",
+"max": 0.05
+},
+"sounds/weapons/tengu/ivy_weapon_fire_release_02": {
+"clip": "mute",
+"hero": "tengu",
+"max": 0.05
+},
+"sounds/weapons/tengu/ivy_weapon_fire_release_03": {
+"clip": "mute",
+"hero": "tengu",
+"max": 0.05
+},
+"sounds/weapons/tengu/ivy_weapon_fire_release_04": {
+"clip": "mute",
+"hero": "tengu",
+"max": 0.05
+},
+"sounds/weapons/tengu/ivy_weapon_fire_tail_01": {
+"clip": "mute",
+"hero": "tengu",
+"max": 0.05
+},
+"sounds/weapons/tengu/ivy_weapon_fire_tail_02": {
+"clip": "mute",
+"hero": "tengu",
+"max": 0.05
+},
+"sounds/weapons/tengu/ivy_weapon_fire_tail_03": {
+"clip": "mute",
+"hero": "tengu",
+"max": 0.05
+},
+"sounds/weapons/tengu/ivy_weapon_fire_tail_04": {
+"clip": "mute",
+"hero": "tengu",
+"max": 0.05
+},
+"sounds/weapons/tengu/ivy_weapon_fire_tail_05": {
+"clip": "mute",
+"hero": "tengu",
+"max": 0.05
+},
+"sounds/weapons/tengu/ivy_weapon_fire_tail_06": {
+"clip": "mute",
+"hero": "tengu",
+"max": 0.05
+},
+"sounds/weapons/tengu/ivy_weapon_fire_tail_07": {
+"clip": "mute",
+"hero": "tengu",
+"max": 0.05
+},
+"sounds/weapons/tengu/ivy_wpn_last_shot_01": {
+"clip": "mute",
+"hero": "tengu",
+"max": 0.05
+},
+"sounds/weapons/tengu/reload/ivy_wpn_reload_end_01": {
+"clip": "p90_end",
+"hero": "tengu",
+"max": 0.5
+},
+"sounds/weapons/tengu/reload/ivy_wpn_reload_end_02": {
+"clip": "p90_end",
+"hero": "tengu",
+"max": 0.5
+},
+"sounds/weapons/tengu/reload/ivy_wpn_reload_end_03": {
+"clip": "p90_end",
+"hero": "tengu",
+"max": 0.5
+},
+"sounds/weapons/tengu/reload/ivy_wpn_reload_mid_01": {
+"clip": "p90_mid",
+"hero": "tengu",
+"max": 0.48
+},
+"sounds/weapons/tengu/reload/ivy_wpn_reload_mid_02": {
+"clip": "p90_mid",
+"hero": "tengu",
+"max": 0.48
+},
+"sounds/weapons/tengu/reload/ivy_wpn_reload_mid_03": {
+"clip": "p90_mid",
+"hero": "tengu",
+"max": 0.48
+},
+"sounds/weapons/tengu/reload/ivy_wpn_reload_start_01": {
+"clip": "p90_start",
+"hero": "tengu",
+"max": 1.26
+},
+"sounds/weapons/tengu/reload/ivy_wpn_reload_start_02": {
+"clip": "p90_start",
+"hero": "tengu",
+"max": 1.26
+},
+"sounds/weapons/tengu/reload/ivy_wpn_reload_start_03": {
+"clip": "p90_start",
+"hero": "tengu",
+"max": 1.26
+},
+"sounds/weapons/vampirebat/reload/vampirebat_wpn_reload_end_01": {
+"clip": "p250_end",
+"hero": "vampirebat",
+"max": 0.35
+},
+"sounds/weapons/vampirebat/reload/vampirebat_wpn_reload_end_02": {
+"clip": "p250_end",
+"hero": "vampirebat",
+"max": 0.35
+},
+"sounds/weapons/vampirebat/reload/vampirebat_wpn_reload_end_03": {
+"clip": "p250_end",
+"hero": "vampirebat",
+"max": 0.35
+},
+"sounds/weapons/vampirebat/reload/vampirebat_wpn_reload_mid_01": {
+"clip": "p250_mid",
+"hero": "vampirebat",
+"max": 0.92
+},
+"sounds/weapons/vampirebat/reload/vampirebat_wpn_reload_mid_02": {
+"clip": "p250_mid",
+"hero": "vampirebat",
+"max": 0.92
+},
+"sounds/weapons/vampirebat/reload/vampirebat_wpn_reload_mid_03": {
+"clip": "p250_mid",
+"hero": "vampirebat",
+"max": 0.92
+},
+"sounds/weapons/vampirebat/reload/vampirebat_wpn_reload_start_01": {
+"clip": "p250_start",
+"hero": "vampirebat",
+"max": 0.61
+},
+"sounds/weapons/vampirebat/reload/vampirebat_wpn_reload_start_02": {
+"clip": "p250_start",
+"hero": "vampirebat",
+"max": 0.61
+},
+"sounds/weapons/vampirebat/reload/vampirebat_wpn_reload_start_03": {
+"clip": "p250_start",
+"hero": "vampirebat",
+"max": 0.61
+},
+"sounds/weapons/vampirebat/vampirebat_weapon_fire_first_01": {
+"clip": "p250_fire",
+"hero": "vampirebat",
+"max": 0.8
+},
+"sounds/weapons/vampirebat/vampirebat_weapon_fire_first_02": {
+"clip": "p250_fire",
+"hero": "vampirebat",
+"max": 0.8
+},
+"sounds/weapons/vampirebat/vampirebat_weapon_fire_first_03": {
+"clip": "p250_fire",
+"hero": "vampirebat",
+"max": 0.8
+},
+"sounds/weapons/vampirebat/vampirebat_weapon_fire_first_04": {
+"clip": "p250_fire",
+"hero": "vampirebat",
+"max": 0.8
+},
+"sounds/weapons/vampirebat/vampirebat_weapon_fire_first_05": {
+"clip": "p250_fire",
+"hero": "vampirebat",
+"max": 0.8
+},
+"sounds/weapons/vampirebat/vampirebat_weapon_fire_first_06": {
+"clip": "p250_fire",
+"hero": "vampirebat",
+"max": 0.8
+},
+"sounds/weapons/vampirebat/vampirebat_weapon_fire_first_07": {
+"clip": "p250_fire",
+"hero": "vampirebat",
+"max": 0.8
+},
+"sounds/weapons/vampirebat/vampirebat_weapon_fire_first_08": {
+"clip": "p250_fire",
+"hero": "vampirebat",
+"max": 0.8
+},
+"sounds/weapons/vampirebat/vampirebat_weapon_fire_first_09": {
+"clip": "p250_fire",
+"hero": "vampirebat",
+"max": 0.8
+},
+"sounds/weapons/vampirebat/vampirebat_weapon_fire_first_10": {
+"clip": "p250_fire",
+"hero": "vampirebat",
+"max": 0.8
+},
+"sounds/weapons/vampirebat/vampirebat_weapon_fire_main_01": {
+"clip": "p250_fire",
+"hero": "vampirebat",
+"max": 0.8
+},
+"sounds/weapons/vampirebat/vampirebat_weapon_fire_main_02": {
+"clip": "p250_fire",
+"hero": "vampirebat",
+"max": 0.8
+},
+"sounds/weapons/vampirebat/vampirebat_weapon_fire_main_03": {
+"clip": "p250_fire",
+"hero": "vampirebat",
+"max": 0.8
+},
+"sounds/weapons/vampirebat/vampirebat_weapon_fire_main_04": {
+"clip": "p250_fire",
+"hero": "vampirebat",
+"max": 0.8
+},
+"sounds/weapons/vampirebat/vampirebat_weapon_fire_main_05": {
+"clip": "p250_fire",
+"hero": "vampirebat",
+"max": 0.8
+},
+"sounds/weapons/vampirebat/vampirebat_weapon_fire_main_06": {
+"clip": "p250_fire",
+"hero": "vampirebat",
+"max": 0.8
+},
+"sounds/weapons/vampirebat/vampirebat_weapon_fire_main_07": {
+"clip": "p250_fire",
+"hero": "vampirebat",
+"max": 0.8
+},
+"sounds/weapons/vampirebat/vampirebat_weapon_fire_main_08": {
+"clip": "p250_fire",
+"hero": "vampirebat",
+"max": 0.8
+},
+"sounds/weapons/vampirebat/vampirebat_weapon_fire_main_09": {
+"clip": "p250_fire",
+"hero": "vampirebat",
+"max": 0.8
+},
+"sounds/weapons/vampirebat/vampirebat_weapon_fire_main_10": {
+"clip": "p250_fire",
+"hero": "vampirebat",
+"max": 0.8
+},
+"sounds/weapons/vampirebat/vampirebat_weapon_fire_tail_01": {
+"clip": "mute",
+"hero": "vampirebat",
+"max": 0.05
+},
+"sounds/weapons/vampirebat/vampirebat_weapon_fire_tail_02": {
+"clip": "mute",
+"hero": "vampirebat",
+"max": 0.05
+},
+"sounds/weapons/vampirebat/vampirebat_weapon_fire_tail_03": {
+"clip": "mute",
+"hero": "vampirebat",
+"max": 0.05
+},
+"sounds/weapons/vampirebat/vampirebat_weapon_fire_tail_04": {
+"clip": "mute",
+"hero": "vampirebat",
+"max": 0.05
+},
+"sounds/weapons/vampirebat/vampirebat_weapon_fire_tail_05": {
+"clip": "mute",
+"hero": "vampirebat",
+"max": 0.05
+},
+"sounds/weapons/vampirebat/vampirebat_weapon_fire_tail_06": {
+"clip": "mute",
+"hero": "vampirebat",
+"max": 0.05
+},
+"sounds/weapons/viper/reload/vyper_wpn_reload_end_01": {
+"clip": "p90_end",
+"hero": "viper",
+"max": 0.53
+},
+"sounds/weapons/viper/reload/vyper_wpn_reload_end_02": {
+"clip": "p90_end",
+"hero": "viper",
+"max": 0.53
+},
+"sounds/weapons/viper/reload/vyper_wpn_reload_end_03": {
+"clip": "p90_end",
+"hero": "viper",
+"max": 0.53
+},
+"sounds/weapons/viper/reload/vyper_wpn_reload_mid_01": {
+"clip": "p90_mid",
+"hero": "viper",
+"max": 0.89
+},
+"sounds/weapons/viper/reload/vyper_wpn_reload_mid_02": {
+"clip": "p90_mid",
+"hero": "viper",
+"max": 0.89
+},
+"sounds/weapons/viper/reload/vyper_wpn_reload_mid_03": {
+"clip": "p90_mid",
+"hero": "viper",
+"max": 0.89
+},
+"sounds/weapons/viper/reload/vyper_wpn_reload_start_01": {
+"clip": "p90_start",
+"hero": "viper",
+"max": 0.92
+},
+"sounds/weapons/viper/reload/vyper_wpn_reload_start_02": {
+"clip": "p90_start",
+"hero": "viper",
+"max": 0.92
+},
+"sounds/weapons/viper/reload/vyper_wpn_reload_start_03": {
+"clip": "p90_start",
+"hero": "viper",
+"max": 0.92
+},
+"sounds/weapons/viper/viper_weapon_release_01": {
+"clip": "mute",
+"hero": "viper",
+"max": 0.05
+},
+"sounds/weapons/viper/viper_weapon_release_02": {
+"clip": "mute",
+"hero": "viper",
+"max": 0.05
+},
+"sounds/weapons/viper/viper_weapon_release_03": {
+"clip": "mute",
+"hero": "viper",
+"max": 0.05
+},
+"sounds/weapons/viper/viper_weapon_release_04": {
+"clip": "mute",
+"hero": "viper",
+"max": 0.05
+},
+"sounds/weapons/viper/viper_weapon_release_05": {
+"clip": "mute",
+"hero": "viper",
+"max": 0.05
+},
+"sounds/weapons/viper/viper_weapon_release_06": {
+"clip": "mute",
+"hero": "viper",
+"max": 0.05
+},
+"sounds/weapons/viper/viper_weapon_release_07": {
+"clip": "mute",
+"hero": "viper",
+"max": 0.05
+},
+"sounds/weapons/viper/viper_weapon_release_08": {
+"clip": "mute",
+"hero": "viper",
+"max": 0.05
+},
+"sounds/weapons/viper/viper_weapon_release_09": {
+"clip": "mute",
+"hero": "viper",
+"max": 0.05
+},
+"sounds/weapons/viper/viper_weapon_release_10": {
+"clip": "mute",
+"hero": "viper",
+"max": 0.05
+},
+"sounds/weapons/viper/viper_weapon_release_11": {
+"clip": "mute",
+"hero": "viper",
+"max": 0.05
+},
+"sounds/weapons/viper/viper_weapon_release_12": {
+"clip": "mute",
+"hero": "viper",
+"max": 0.05
+},
+"sounds/weapons/viper/viper_weapon_shot_first_01": {
+"clip": "p90_fire",
+"hero": "viper",
+"max": 0.8
+},
+"sounds/weapons/viper/viper_weapon_shot_first_02": {
+"clip": "p90_fire",
+"hero": "viper",
+"max": 0.8
+},
+"sounds/weapons/viper/viper_weapon_shot_first_03": {
+"clip": "p90_fire",
+"hero": "viper",
+"max": 0.8
+},
+"sounds/weapons/viper/viper_weapon_shot_first_04": {
+"clip": "p90_fire",
+"hero": "viper",
+"max": 0.8
+},
+"sounds/weapons/viper/viper_weapon_shot_first_05": {
+"clip": "p90_fire",
+"hero": "viper",
+"max": 0.8
+},
+"sounds/weapons/viper/viper_weapon_shot_first_06": {
+"clip": "p90_fire",
+"hero": "viper",
+"max": 0.8
+},
+"sounds/weapons/viper/viper_weapon_shot_first_07": {
+"clip": "p90_fire",
+"hero": "viper",
+"max": 0.8
+},
+"sounds/weapons/viper/viper_weapon_shot_first_08": {
+"clip": "p90_fire",
+"hero": "viper",
+"max": 0.8
+},
+"sounds/weapons/viper/viper_weapon_shot_first_09": {
+"clip": "p90_fire",
+"hero": "viper",
+"max": 0.8
+},
+"sounds/weapons/viper/viper_weapon_shot_first_10": {
+"clip": "p90_fire",
+"hero": "viper",
+"max": 0.8
+},
+"sounds/weapons/viper/viper_weapon_shot_first_11": {
+"clip": "p90_fire",
+"hero": "viper",
+"max": 0.8
+},
+"sounds/weapons/viper/viper_weapon_shot_first_12": {
+"clip": "p90_fire",
+"hero": "viper",
+"max": 0.8
+},
+"sounds/weapons/viper/viper_weapon_shot_mid_01": {
+"clip": "p90_fire",
+"hero": "viper",
+"max": 0.8
+},
+"sounds/weapons/viper/viper_weapon_shot_mid_02": {
+"clip": "p90_fire",
+"hero": "viper",
+"max": 0.8
+},
+"sounds/weapons/viper/viper_weapon_shot_mid_03": {
+"clip": "p90_fire",
+"hero": "viper",
+"max": 0.8
+},
+"sounds/weapons/viper/viper_weapon_shot_mid_04": {
+"clip": "p90_fire",
+"hero": "viper",
+"max": 0.8
+},
+"sounds/weapons/viper/viper_weapon_shot_mid_05": {
+"clip": "p90_fire",
+"hero": "viper",
+"max": 0.8
+},
+"sounds/weapons/viper/viper_weapon_shot_mid_06": {
+"clip": "p90_fire",
+"hero": "viper",
+"max": 0.8
+},
+"sounds/weapons/viper/viper_weapon_shot_mid_07": {
+"clip": "p90_fire",
+"hero": "viper",
+"max": 0.8
+},
+"sounds/weapons/viper/viper_weapon_shot_mid_08": {
+"clip": "p90_fire",
+"hero": "viper",
+"max": 0.8
+},
+"sounds/weapons/viper/viper_weapon_shot_mid_09": {
+"clip": "p90_fire",
+"hero": "viper",
+"max": 0.8
+},
+"sounds/weapons/viper/viper_weapon_shot_mid_10": {
+"clip": "p90_fire",
+"hero": "viper",
+"max": 0.8
+},
+"sounds/weapons/viper/viper_weapon_shot_mid_11": {
+"clip": "p90_fire",
+"hero": "viper",
+"max": 0.8
+},
+"sounds/weapons/viper/viper_weapon_shot_mid_12": {
+"clip": "p90_fire",
+"hero": "viper",
+"max": 0.8
+},
+"sounds/weapons/viper/viper_weapon_tail_01": {
+"clip": "mute",
+"hero": "viper",
+"max": 0.05
+},
+"sounds/weapons/viper/viper_weapon_tail_02": {
+"clip": "mute",
+"hero": "viper",
+"max": 0.05
+},
+"sounds/weapons/viper/viper_weapon_tail_03": {
+"clip": "mute",
+"hero": "viper",
+"max": 0.05
+},
+"sounds/weapons/viper/viper_weapon_tail_04": {
+"clip": "mute",
+"hero": "viper",
+"max": 0.05
+},
+"sounds/weapons/viper/viper_weapon_tail_05": {
+"clip": "mute",
+"hero": "viper",
+"max": 0.05
+},
+"sounds/weapons/viper/viper_weapon_tail_06": {
+"clip": "mute",
+"hero": "viper",
+"max": 0.05
+},
+"sounds/weapons/viper/viper_weapon_tail_07": {
+"clip": "mute",
+"hero": "viper",
+"max": 0.05
+},
+"sounds/weapons/viper/viper_weapon_tail_08": {
+"clip": "mute",
+"hero": "viper",
+"max": 0.05
+},
+"sounds/weapons/viper/viper_weapon_tail_09": {
+"clip": "mute",
+"hero": "viper",
+"max": 0.05
+},
+"sounds/weapons/viper/viper_weapon_tail_10": {
+"clip": "mute",
+"hero": "viper",
+"max": 0.05
+},
+"sounds/weapons/viper/viper_weapon_tail_11": {
+"clip": "mute",
+"hero": "viper",
+"max": 0.05
+},
+"sounds/weapons/viper/viper_weapon_tail_12": {
+"clip": "mute",
+"hero": "viper",
+"max": 0.05
+},
+"sounds/weapons/viper/vyper_wpn_last_shot_01": {
+"clip": "mute",
+"hero": "viper",
+"max": 0.05
+},
+"sounds/weapons/viscous/reload/viscous_wpn_reload_end_01": {
+"clip": "scar20_end",
+"hero": "viscous",
+"max": 0.64
+},
+"sounds/weapons/viscous/reload/viscous_wpn_reload_end_02": {
+"clip": "scar20_end",
+"hero": "viscous",
+"max": 0.64
+},
+"sounds/weapons/viscous/reload/viscous_wpn_reload_end_03": {
+"clip": "scar20_end",
+"hero": "viscous",
+"max": 0.64
+},
+"sounds/weapons/viscous/reload/viscous_wpn_reload_mid_01": {
+"clip": "scar20_mid",
+"hero": "viscous",
+"max": 0.91
+},
+"sounds/weapons/viscous/reload/viscous_wpn_reload_mid_02": {
+"clip": "scar20_mid",
+"hero": "viscous",
+"max": 0.91
+},
+"sounds/weapons/viscous/reload/viscous_wpn_reload_mid_03": {
+"clip": "scar20_mid",
+"hero": "viscous",
+"max": 0.91
+},
+"sounds/weapons/viscous/reload/viscous_wpn_reload_start_01": {
+"clip": "scar20_start",
+"hero": "viscous",
+"max": 1.27
+},
+"sounds/weapons/viscous/reload/viscous_wpn_reload_start_02": {
+"clip": "scar20_start",
+"hero": "viscous",
+"max": 1.27
+},
+"sounds/weapons/viscous/reload/viscous_wpn_reload_start_03": {
+"clip": "scar20_start",
+"hero": "viscous",
+"max": 1.27
+},
+"sounds/weapons/viscous/viscous_wpn_fire_first_01": {
+"clip": "scar20_fire",
+"hero": "viscous",
+"max": 0.8
+},
+"sounds/weapons/viscous/viscous_wpn_fire_first_02": {
+"clip": "scar20_fire",
+"hero": "viscous",
+"max": 0.8
+},
+"sounds/weapons/viscous/viscous_wpn_fire_first_03": {
+"clip": "scar20_fire",
+"hero": "viscous",
+"max": 0.8
+},
+"sounds/weapons/viscous/viscous_wpn_fire_first_04": {
+"clip": "scar20_fire",
+"hero": "viscous",
+"max": 0.8
+},
+"sounds/weapons/viscous/viscous_wpn_fire_first_05": {
+"clip": "scar20_fire",
+"hero": "viscous",
+"max": 0.8
+},
+"sounds/weapons/viscous/viscous_wpn_fire_first_06": {
+"clip": "scar20_fire",
+"hero": "viscous",
+"max": 0.8
+},
+"sounds/weapons/viscous/viscous_wpn_fire_main_01": {
+"clip": "scar20_fire",
+"hero": "viscous",
+"max": 0.8
+},
+"sounds/weapons/viscous/viscous_wpn_fire_main_02": {
+"clip": "scar20_fire",
+"hero": "viscous",
+"max": 0.8
+},
+"sounds/weapons/viscous/viscous_wpn_fire_main_03": {
+"clip": "scar20_fire",
+"hero": "viscous",
+"max": 0.8
+},
+"sounds/weapons/viscous/viscous_wpn_fire_main_04": {
+"clip": "scar20_fire",
+"hero": "viscous",
+"max": 0.8
+},
+"sounds/weapons/viscous/viscous_wpn_fire_main_05": {
+"clip": "scar20_fire",
+"hero": "viscous",
+"max": 0.8
+},
+"sounds/weapons/viscous/viscous_wpn_fire_main_06": {
+"clip": "scar20_fire",
+"hero": "viscous",
+"max": 0.8
+},
+"sounds/weapons/viscous/viscous_wpn_last_shot_01": {
+"clip": "mute",
+"hero": "viscous",
+"max": 0.05
+},
+"sounds/weapons/warden/reload/warden_wpn_reload_end_01": {
+"clip": "scar20_end",
+"hero": "warden",
+"max": 0.6
+},
+"sounds/weapons/warden/reload/warden_wpn_reload_end_02": {
+"clip": "scar20_end",
+"hero": "warden",
+"max": 0.6
+},
+"sounds/weapons/warden/reload/warden_wpn_reload_end_03": {
+"clip": "scar20_end",
+"hero": "warden",
+"max": 0.6
+},
+"sounds/weapons/warden/reload/warden_wpn_reload_mid_01": {
+"clip": "scar20_mid",
+"hero": "warden",
+"max": 0.58
+},
+"sounds/weapons/warden/reload/warden_wpn_reload_mid_02": {
+"clip": "scar20_mid",
+"hero": "warden",
+"max": 0.58
+},
+"sounds/weapons/warden/reload/warden_wpn_reload_mid_03": {
+"clip": "scar20_mid",
+"hero": "warden",
+"max": 0.58
+},
+"sounds/weapons/warden/reload/warden_wpn_reload_start_01": {
+"clip": "scar20_start",
+"hero": "warden",
+"max": 1.46
+},
+"sounds/weapons/warden/reload/warden_wpn_reload_start_02": {
+"clip": "scar20_start",
+"hero": "warden",
+"max": 1.46
+},
+"sounds/weapons/warden/reload/warden_wpn_reload_start_03": {
+"clip": "scar20_start",
+"hero": "warden",
+"max": 1.46
+},
+"sounds/weapons/warden/warden_weapon_fire_01": {
+"clip": "scar20_fire",
+"hero": "warden",
+"max": 0.8
+},
+"sounds/weapons/warden/warden_weapon_fire_02": {
+"clip": "scar20_fire",
+"hero": "warden",
+"max": 0.8
+},
+"sounds/weapons/warden/warden_weapon_fire_03": {
+"clip": "scar20_fire",
+"hero": "warden",
+"max": 0.8
+},
+"sounds/weapons/warden/warden_weapon_fire_04": {
+"clip": "scar20_fire",
+"hero": "warden",
+"max": 0.8
+},
+"sounds/weapons/warden/warden_weapon_fire_05": {
+"clip": "scar20_fire",
+"hero": "warden",
+"max": 0.8
+},
+"sounds/weapons/warden/warden_wpn_last_shot_01": {
+"clip": "mute",
+"hero": "warden",
+"max": 0.05
+},
+"sounds/weapons/werewolf/reload/werewolf_wpn_rifle_reload_end_01": {
+"clip": "nova_end",
+"hero": "werewolf",
+"max": 1.42
+},
+"sounds/weapons/werewolf/reload/werewolf_wpn_rifle_reload_end_02": {
+"clip": "nova_end",
+"hero": "werewolf",
+"max": 1.42
+},
+"sounds/weapons/werewolf/reload/werewolf_wpn_rifle_reload_end_03": {
+"clip": "nova_end",
+"hero": "werewolf",
+"max": 1.42
+},
+"sounds/weapons/werewolf/reload/werewolf_wpn_rifle_reload_round_01": {
+"clip": "nova_round",
+"hero": "werewolf",
+"max": 0.26
+},
+"sounds/weapons/werewolf/reload/werewolf_wpn_rifle_reload_round_02": {
+"clip": "nova_round",
+"hero": "werewolf",
+"max": 0.26
+},
+"sounds/weapons/werewolf/reload/werewolf_wpn_rifle_reload_round_03": {
+"clip": "nova_round",
+"hero": "werewolf",
+"max": 0.26
+},
+"sounds/weapons/werewolf/reload/werewolf_wpn_rifle_reload_round_04": {
+"clip": "nova_round",
+"hero": "werewolf",
+"max": 0.26
+},
+"sounds/weapons/werewolf/reload/werewolf_wpn_rifle_reload_round_05": {
+"clip": "nova_round",
+"hero": "werewolf",
+"max": 0.26
+},
+"sounds/weapons/werewolf/reload/werewolf_wpn_rifle_reload_start_01": {
+"clip": "nova_start",
+"hero": "werewolf",
+"max": 1.72
+},
+"sounds/weapons/werewolf/reload/werewolf_wpn_rifle_reload_start_02": {
+"clip": "nova_start",
+"hero": "werewolf",
+"max": 1.72
+},
+"sounds/weapons/werewolf/reload/werewolf_wpn_rifle_reload_start_03": {
+"clip": "nova_start",
+"hero": "werewolf",
+"max": 1.72
+},
+"sounds/weapons/werewolf/werewolf_wpn_rifle_fire_01": {
+"clip": "nova_fire",
+"hero": "werewolf",
+"max": 1.6
+},
+"sounds/weapons/werewolf/werewolf_wpn_rifle_fire_02": {
+"clip": "nova_fire",
+"hero": "werewolf",
+"max": 1.6
+},
+"sounds/weapons/werewolf/werewolf_wpn_rifle_fire_03": {
+"clip": "nova_fire",
+"hero": "werewolf",
+"max": 1.6
+},
+"sounds/weapons/werewolf/werewolf_wpn_rifle_fire_04": {
+"clip": "nova_fire",
+"hero": "werewolf",
+"max": 1.6
+},
+"sounds/weapons/werewolf/werewolf_wpn_rifle_fire_first_01": {
+"clip": "nova_fire",
+"hero": "werewolf",
+"max": 1.6
+},
+"sounds/weapons/werewolf/werewolf_wpn_rifle_fire_first_02": {
+"clip": "nova_fire",
+"hero": "werewolf",
+"max": 1.6
+},
+"sounds/weapons/werewolf/werewolf_wpn_rifle_fire_first_03": {
+"clip": "nova_fire",
+"hero": "werewolf",
+"max": 1.6
+},
+"sounds/weapons/werewolf/werewolf_wpn_rifle_fire_first_04": {
+"clip": "nova_fire",
+"hero": "werewolf",
+"max": 1.6
+},
+"sounds/weapons/werewolf/werewolf_wpn_rifle_fire_tail_01": {
+"clip": "mute",
+"hero": "werewolf",
+"max": 0.05
+},
+"sounds/weapons/werewolf/werewolf_wpn_rifle_fire_tail_02": {
+"clip": "mute",
+"hero": "werewolf",
+"max": 0.05
+},
+"sounds/weapons/werewolf/werewolf_wpn_rifle_fire_tail_03": {
+"clip": "mute",
+"hero": "werewolf",
+"max": 0.05
+},
+"sounds/weapons/werewolf/werewolf_wpn_rifle_fire_tail_04": {
+"clip": "mute",
+"hero": "werewolf",
+"max": 0.05
+},
+"sounds/weapons/wraith/reload/wraith_wpn_reload_end_01": {
+"clip": "m249_end_wraith",
+"hero": "wraith",
+"max": 1.36
+},
+"sounds/weapons/wraith/reload/wraith_wpn_reload_end_02": {
+"clip": "m249_end_wraith",
+"hero": "wraith",
+"max": 1.36
+},
+"sounds/weapons/wraith/reload/wraith_wpn_reload_end_03": {
+"clip": "m249_end_wraith",
+"hero": "wraith",
+"max": 1.36
+},
+"sounds/weapons/wraith/reload/wraith_wpn_reload_start_01": {
+"clip": "m249_start_wraith",
+"hero": "wraith",
+"max": 2.45
+},
+"sounds/weapons/wraith/reload/wraith_wpn_reload_start_02": {
+"clip": "m249_start_wraith",
+"hero": "wraith",
+"max": 2.45
+},
+"sounds/weapons/wraith/reload/wraith_wpn_reload_start_03": {
+"clip": "m249_start_wraith",
+"hero": "wraith",
+"max": 2.45
+},
+"sounds/weapons/wraith/wraith_weapon_fire_first_01": {
+"clip": "m249_fire",
+"hero": "wraith",
+"max": 0.35
+},
+"sounds/weapons/wraith/wraith_weapon_fire_first_02": {
+"clip": "m249_fire",
+"hero": "wraith",
+"max": 0.35
+},
+"sounds/weapons/wraith/wraith_weapon_fire_first_03": {
+"clip": "m249_fire",
+"hero": "wraith",
+"max": 0.35
+},
+"sounds/weapons/wraith/wraith_weapon_fire_first_04": {
+"clip": "m249_fire",
+"hero": "wraith",
+"max": 0.35
+},
+"sounds/weapons/wraith/wraith_weapon_fire_first_05": {
+"clip": "m249_fire",
+"hero": "wraith",
+"max": 0.35
+},
+"sounds/weapons/wraith/wraith_weapon_fire_first_06": {
+"clip": "m249_fire",
+"hero": "wraith",
+"max": 0.35
+},
+"sounds/weapons/wraith/wraith_weapon_fire_main_01": {
+"clip": "m249_fire",
+"hero": "wraith",
+"max": 0.8
+},
+"sounds/weapons/wraith/wraith_weapon_fire_main_02": {
+"clip": "m249_fire",
+"hero": "wraith",
+"max": 0.8
+},
+"sounds/weapons/wraith/wraith_weapon_fire_main_03": {
+"clip": "m249_fire",
+"hero": "wraith",
+"max": 0.8
+},
+"sounds/weapons/wraith/wraith_weapon_fire_main_04": {
+"clip": "m249_fire",
+"hero": "wraith",
+"max": 0.8
+},
+"sounds/weapons/wraith/wraith_weapon_fire_main_05": {
+"clip": "m249_fire",
+"hero": "wraith",
+"max": 0.8
+},
+"sounds/weapons/wraith/wraith_weapon_fire_main_06": {
+"clip": "m249_fire",
+"hero": "wraith",
+"max": 0.8
+},
+"sounds/weapons/wraith/wraith_weapon_fire_tail_01": {
+"clip": "mute",
+"hero": "wraith",
+"max": 0.05
+},
+"sounds/weapons/wraith/wraith_weapon_fire_tail_02": {
+"clip": "mute",
+"hero": "wraith",
+"max": 0.05
+},
+"sounds/weapons/wraith/wraith_weapon_fire_tail_03": {
+"clip": "mute",
+"hero": "wraith",
+"max": 0.05
+},
+"sounds/weapons/wraith/wraith_weapon_fire_tail_04": {
+"clip": "mute",
+"hero": "wraith",
+"max": 0.05
+},
+"sounds/weapons/wraith/wraith_weapon_fire_tail_05": {
+"clip": "mute",
+"hero": "wraith",
+"max": 0.05
+},
+"sounds/weapons/wraith/wraith_weapon_fire_tail_06": {
+"clip": "mute",
+"hero": "wraith",
+"max": 0.05
+},
+"sounds/weapons/wraith/wraith_wpn_last_shot_01": {
+"clip": "mute",
+"hero": "wraith",
+"max": 0.05
+}
+}

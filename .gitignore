@@ -1,0 +1,4 @@
+__pycache__/
+*.vpk
+*.zip
+gameinfo.gi.original
